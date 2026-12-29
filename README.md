@@ -31,11 +31,11 @@
 
 | 模块 | 核心资产 | 直达超链接 | 规格 / 状态 |
 | :--- | :--- | :--- | :--- |
-| **🔧 SolidWorks (SW)** | 最终优化版整机总装 | [总装 `Robot_WLR_Final.SLDASM`](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_WLR_Final.SLDASM) · [全部零件 `parts/`](01_机械_Mechanical/01_SolidWorks_最终优化版/parts/) | ✅ 33 实例 / 28 零件 · 48 配合全绿 |
+| **🔧 SolidWorks (SW)** | 最终优化版整机总装 | [总装 `Robot_WLR_Final.SLDASM`](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_WLR_Final.SLDASM) · [全部零件 `parts/`](01_机械_Mechanical/01_SolidWorks_最终优化版/parts/) | ✅ 37 实例 / 29 零件 · 48 配合全绿 |
 | **🏭 发加工 STEP 包** | 全机纯单件无电机 STEP | [44 件图解加工清单](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) · [`STEP_加工零件包/`](01_机械_Mechanical/01_SolidWorks_最终优化版/STEP_加工零件包/) | ✅ 机身 16 + 轮腿 26 + 拼版 2 · 含 39 预览图 |
 | **📐 URDF 模型** | 标准树状模型与网格 | [`robot.urdf`](01_机械_Mechanical/02_URDF与USD模型/URDF/robot.urdf) · [`URDF/` 目录](01_机械_Mechanical/02_URDF与USD模型/URDF/) · [闭环说明](01_机械_Mechanical/02_URDF与USD模型/README.md) | ✅ 19 连杆 / 18 树关节 · 222 STL |
 | **🚀 Isaac Lab USD** | 实机训练用闭环 USD | [训练入口 `robot_wlr_range_checked.usda`](01_机械_Mechanical/02_URDF与USD模型/USD_IsaacLab/robot_wlr_range_checked.usda) · [基础闭环 `.usd`](01_机械_Mechanical/02_URDF与USD模型/USD_IsaacLab/robot_wlr_closed_loop.usd) | ✅ 精简 3 文件 · 含圆柱轮胎与安全限位 |
-| **🎬 配图与演示视频** | 视图、轴套标注与爆炸动画 | [轴套位置标注图](01_机械_Mechanical/03_配图与爆炸演示视频/03_闭链六连杆黑色POM轴套位置标注.jpg) · [全部配图与视频](01_机械_Mechanical/03_配图与爆炸演示视频/) | ✅ 5 张高清图 + 2 组内嵌 GIF / 720p MP4 |
+| **🎬 配图与演示视频** | 视图、轴套标注与爆炸动画 | [轴套位置标注图](01_机械_Mechanical/03_配图与爆炸演示视频/03_闭链六连杆黑色POM轴套位置标注.jpg) · [全部配图与视频](01_机械_Mechanical/03_配图与爆炸演示视频/) | ✅ 6 张高清图 + 3 组内嵌 GIF / 720p MP4 |
 | **⚡ 硬件资料** | 主控、电机手册与屏幕电源 | [`02_硬件_Hardware/`](02_硬件_Hardware/) | 🚧 待整理上传 |
 | **💻 软件固件** | STM32H723 实机部署与权重 | [`03_软件_Software/`](03_软件_Software/) | 🚧 待整理上传 |
 
@@ -67,6 +67,12 @@
 
 > 🎬 [查看 / 下载 1280×720 高清原视频：侧板与玻纤套安装演示.mp4](01_机械_Mechanical/03_配图与爆炸演示视频/侧板与玻纤套安装演示.mp4)
 
+#### 同轴双层齿轮 5 步叠装演示（16 秒）
+
+![同轴齿轮叠装演示](01_机械_Mechanical/03_配图与爆炸演示视频/同轴齿轮叠装演示.gif)
+
+> 🎬 [查看 / 下载 1280×720 高清原视频：同轴齿轮叠装演示.mp4](01_机械_Mechanical/03_配图与爆炸演示视频/同轴齿轮叠装演示.mp4)
+
 ---
 
 <a id="tree"></a>
@@ -76,8 +82,8 @@
 Wheel_legged_RL/
 ├── 01_机械_Mechanical/                       # ✅ 已上传：最终优化版机械全套资料
 │   ├── 01_SolidWorks_最终优化版/
-│   │   ├── Robot_WLR_Final.SLDASM            # 唯一最终完整总装（33 实例 / 28 零件全收口至 parts/）
-│   │   ├── parts/                            # 全部 28 个 SolidWorks 零件（.SLDPRT）及材料库
+│   │   ├── Robot_WLR_Final.SLDASM            # 唯一最终完整总装（37 实例 / 29 零件全收口至 parts/）
+│   │   ├── parts/                            # 全部 29 个 SolidWorks 零件（.SLDPRT）及材料库
 │   │   ├── STEP_加工零件包/                   # 44 个纯单件无电机 STEP（机身 16 + 轮腿 26 + 拼版 2 + 39 预览图）
 │   │   └── README.md                         # 装配说明、图解加工清单与整机质量核对
 │   ├── 02_URDF与USD模型/
@@ -90,8 +96,10 @@ Wheel_legged_RL/
 │       ├── 03_闭链六连杆黑色POM轴套位置标注.jpg
 │       ├── 04_整机全局爆炸分镜.jpg
 │       ├── 05_侧板与玻纤套5步安装分镜.jpg
+│       ├── 06_同轴齿轮5步叠装分镜.jpg
 │       ├── 整机全局爆炸演示.gif / .mp4
-│       └── 侧板与玻纤套安装演示.gif / .mp4
+│       ├── 侧板与玻纤套安装演示.gif / .mp4
+│       └── 同轴齿轮叠装演示.gif / .mp4
 ├── 02_硬件_Hardware/                         # 🚧 待上传：DM-MC02 主控、电机手册、屏幕与电源板
 └── 03_软件_Software/                         # 🚧 待上传：STM32H723 强化学习部署固件、上位机与权重
 ```

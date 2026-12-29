@@ -8,8 +8,8 @@
 
 ```text
 01_SolidWorks_最终优化版/
-├── Robot_WLR_Final.SLDASM          # 唯一最终整机总装（33 实例 / 28 零件全部指向 parts/，含后板双合页）
-├── parts/                          # 全部 28 个 SolidWorks 零件（.SLDPRT）及自定义材料库
+├── Robot_WLR_Final.SLDASM          # 唯一最终整机总装（37 实例 / 29 零件全部指向 parts/，含后板双合页与 4×白色防撞滚轮）
+├── parts/                          # 全部 29 个 SolidWorks 零件（.SLDPRT）及自定义材料库
 ├── STEP_加工零件包/                 # 全机 44 个纯单件无电机 STEP 加工包（含 2 大 1 小共 3 款实机黑色 POM 轴套与 CNC 拼版）
 │   ├── 01_机身与外壳_Chassis/       # 16 个机身面板、电池仓/盖、绿色玻纤套、ABS 固定块、双轴衬套与防撞滚轮
 │   ├── 02_轮腿连杆与齿轮_Legs/      # 26 个纯单件齿轮、主齿轮压盘、垫圈、同轴轴套、闭链连杆、轮毂与黑色 POM 轴套
@@ -43,7 +43,7 @@
 | <img src="STEP_加工零件包/previews/Center48_Split_Clamp.jpg" width="130"> | [`Center48_Split_Clamp_D28_ID11p9_W7.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Center48_Split_Clamp_D28_ID11p9_W7.STEP) | **双轴外侧开口夹紧环**（OD 28 / ID 11.9 / 宽 7 mm） | 6061 铝 CNC | 2 |
 | <img src="STEP_加工零件包/previews/Center48_Aluminum_Tube.jpg" width="130"> | [`Center48_Aluminum_Tube_OD11p8_ID8_L48.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Center48_Aluminum_Tube_OD11p8_ID8_L48.STEP) | **双轴固定铝管**（OD 11.8 / ID 8 / 长 48 mm） | 6061 铝管车削 | 2 |
 | <img src="STEP_加工零件包/previews/Chassis_Fastening_Block.jpg" width="130"> | [`Chassis_Fastening_Block_6x6x40.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Chassis_Fastening_Block_6x6x40.STEP) | **机身连接角码方条**（6×6×40 mm） | 6061 铝 CNC（或标准件） | 8 |
-| <img src="STEP_加工零件包/previews/Bumper_Roller_OD22_T5.jpg" width="130"> | [`Bumper_Roller_OD22_T5.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Bumper_Roller_OD22_T5.STEP) | **机身防撞滚轮**（OD 22 × 厚 5.0 mm，用于上下台阶防磕碰导轮） | POM / 白色尼龙 CNC | 2~4 |
+| <img src="STEP_加工零件包/previews/Bumper_Roller_OD22_T5.jpg" width="130"> | [`Bumper_Roller_OD22_T5.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Bumper_Roller_OD22_T5.STEP) | **机身防撞滚轮**（OD 22 × 厚 5.0 mm，装于侧板前后下角 4 处，用于上下台阶防磕碰导轮） | POM / 白色尼龙 CNC | 4 |
 
 ---
 
@@ -56,9 +56,9 @@
 
 | 零件预览 | STEP 文件 | 零件说明 | 整机数量 |
 | :---: | :--- | :--- | :---: |
-| <img src="STEP_加工零件包/previews/Leg_Gear_Input_A.jpg" width="130"> | [`Gear_Input_A_27T_T12p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Input_A_27T_T12p5.STEP) | **前髋矮主动齿轮（内层 27 齿，`HIP_1` / `Input_A`）**：厚 12.5 mm，一体圆柱直连电机 | 2 |
+| <img src="STEP_加工零件包/previews/Leg_RearMotor_DriveGear_T11.jpg" width="130"> | [`RearMotor_DriveGear_27T_T11.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/RearMotor_DriveGear_27T_T11.STEP) | **【实机首选】前髋矮主动齿轮（内层 27 齿，光滑圆柱 11.0 mm 版，`HIP_1`）**：`OD 35` 光滑凸台 + 6×M3 沉头孔，配套 `3.0 mm` 机身侧垫圈（`MainGear_Chassis_Washer_OD36_T3.STEP`） | 2 |
+| <img src="STEP_加工零件包/previews/Leg_Gear_Input_A.jpg" width="130"> | [`Gear_Input_A_27T_T12p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Input_A_27T_T12p5.STEP) | **【CAD 备选 · 与上项二选一】前髋矮主动齿轮（内层 27 齿，原 CAD 12.5 mm 版）**：配套 `4.0 mm` 大垫片（`Center48_Rear_Spacer_OD36_ID11p82_T4.STEP`），加工时与上面 11.0 mm 版二选一即可 | 2（备选） |
 | <img src="STEP_加工零件包/previews/Leg_Gear_Input_B_Integral.jpg" width="130"> | [`Gear_Input_B_Integral_27T_L21p4.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Input_B_Integral_27T_L21p4.STEP) | **后髋高主动齿轮（外层 27 齿，`HIP_2` / `Input_B`）**：`OD 35 mm` 光滑圆柱凸台一体拉伸至电机输出面，总长 21.4 mm | 2 |
-| <img src="STEP_加工零件包/previews/Leg_RearMotor_DriveGear_T11.jpg" width="130"> | [`RearMotor_DriveGear_27T_T11.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/RearMotor_DriveGear_27T_T11.STEP) | **实机驱动齿（11 mm 凸台版）**（27 齿，厚 11.0 mm，来自实机配件包） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_Gear_Output_A.jpg" width="130"> | [`Gear_Output_A_Inner_27T_T8.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Output_A_Inner_27T_T8.STEP) | **内侧从动输出齿轮 A**（27 齿，厚 8.0 mm） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_Gear_Output_B.jpg" width="130"> | [`Gear_Output_B_Outer_27T_T12p6.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Output_B_Outer_27T_T12p6.STEP) | **外侧从动输出齿轮 B**（27 齿，厚 12.6 mm） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_MainGear_PressurePlate.jpg" width="130"> | [`MainGear_PressurePlate_OD42_T7p9.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/MainGear_PressurePlate_OD42_T7p9.STEP) | **主齿轮压盘**（OD 42 × 厚 7.9 mm，带 6 孔端面定位） | 2 |
