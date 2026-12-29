@@ -32,7 +32,7 @@
 | <img src="STEP_加工零件包/previews/Plate_side_right_v2.jpg" width="130"> | [`Plate_side_right_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Plate_side_right_v2.STEP) | **右侧板**：含 PCD Ø20 上 3×M3 90° 沉头孔 | 6061 铝合金 CNC | 1 |
 | <img src="STEP_加工零件包/previews/Rear_Panel_Al6061.jpg" width="130"> | [`Rear_Panel_Al6061.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Rear_Panel_Al6061.STEP) | **后板** | 6061 铝合金 CNC | 1 |
 | <img src="STEP_加工零件包/previews/Front_Panel_ABS_Black.jpg" width="130"> | [`Front_Panel_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Front_Panel_ABS_Black.STEP) | **前面板（屏幕面）** | 黑色 ABS（CNC / 打印） | 1 |
-| <img src="STEP_加工零件包/previews/Battery_Box_ABS_Black.jpg" width="130"> | [`Battery_Box_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Battery_Box_ABS_Black.STEP) | **内置电池仓**（适配 6S 3500 mAh `135×43×42 mm`） | 黑色 ABS | 1 |
+| <img src="STEP_加工零件包/previews/Battery_Box_ABS_Black.jpg" width="130"> | [`Battery_Box_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Battery_Box_ABS_Black.STEP) | **内置电池仓**（实机配用 6S 2200 mAh 电池，内部兼容空间 `135×43×42 mm`） | 黑色 ABS | 1 |
 | <img src="STEP_加工零件包/previews/Battery_Lid_ABS_Black.jpg" width="130"> | [`Battery_Lid_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Battery_Lid_ABS_Black.STEP) | **电池仓盖** | 黑色 ABS | 1 |
 | <img src="STEP_加工零件包/previews/Center48_Inner_Support_G10_v2.jpg" width="130"> | [`Center48_Inner_Support_G10_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Center48_Inner_Support_G10_v2.STEP) | **双轴机内支撑套（绿色）**：OD 28 / ID 11.85 / L 20 mm，3×M3 端面攻丝底孔 + 底部 M3 顶丝孔 | FR4 / G10 玻璃纤维 CNC | 2 |
 | <img src="STEP_加工零件包/previews/Screen_Clamp_Block_ABS_v2.jpg" width="130"> | [`Screen_Clamp_Block_ABS_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Screen_Clamp_Block_ABS_v2.STEP) | **前板固定块（单件）**：33×10×9.6 mm，3.4 mm 腰槽 + 沉头避让 | 黑色 ABS | 4 |
@@ -98,7 +98,7 @@
 
 ## 整机质量与新增紧固件清单
 
-- **整机实测/仿真核对质量**：约 **`3.82 kg`**（含 4×DM-J4310 髋电机、2×DM-H6215 轮毂电机、6S 3500 mAh 电池与全套铝件/连杆）。
+- **整机实测总质量**：约 **`4.2 kg`**（含 **6S 2200 mAh** 电池、4×DM-J4310 髋电机、2×DM-H6215 轮毂电机与全套铝件/连杆）。
 - **新增件标准紧固件**：
   - 绿色 G10 双轴支撑套（左右共 2 套）：`M3×12` 90° 沉头内六角螺丝 × 6 + `M3×6` 机米顶丝 × 2
   - 黑色 ABS 前板固定块（上下共 4 个）：`M3×10` 半圆头内六角螺丝 × 4 + `M3` 防松螺母 × 4
