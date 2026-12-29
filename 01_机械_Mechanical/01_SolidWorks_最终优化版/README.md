@@ -8,21 +8,21 @@
 01_SolidWorks_最终优化版/
 ├── Robot_WLR_Final.SLDASM          # 唯一最终整机总装（31 实例 / 27 零件全部指向 parts/）
 ├── parts/                          # 全部 27 个 SolidWorks 零件（.SLDPRT）及自定义材料库
-├── STEP_加工零件包/                 # 全机 45 个纯单件无电机 STEP 加工包（含实机补充件与 CNC 拼版）
-│   ├── 01_机身与外壳_Chassis/       # 15 个机身面板、电池仓、绿色玻纤套、ABS 固定块、双轴衬套与防撞滚轮
+├── STEP_加工零件包/                 # 全机 46 个纯单件无电机 STEP 加工包（含实机补充件与 CNC 拼版）
+│   ├── 01_机身与外壳_Chassis/       # 16 个机身面板、电池仓/盖、绿色玻纤套、ABS 固定块、双轴衬套与防撞滚轮
 │   ├── 02_轮腿连杆与齿轮_Legs/      # 28 个纯单件齿轮、主齿轮压盘、垫圈、同轴轴套、闭链连杆、轮毂与销轴
 │   ├── 03_CNC拼版参考_Nesting/      # 2 个 5 mm 腿部与 3 mm 铝板整板 CNC 拼版参考
 │   └── previews/                   # 全部加工件高清等轴测预览图
 └── README.md                       # 本说明文件
 ```
 
-> **打开方式**：下载整个 `01_SolidWorks_最终优化版/` 文件夹后，用 SolidWorks（2025 及以上）双击打开 `Robot_WLR_Final.SLDASM` 即可自动加载 `parts/` 下全部零件。直接发加工请使用 `STEP_加工零件包/`（45 个纯单件与拼版 STEP，不含任何电机模型）。
+> **打开方式**：下载整个 `01_SolidWorks_最终优化版/` 文件夹后，用 SolidWorks（2025 及以上）双击打开 `Robot_WLR_Final.SLDASM` 即可自动加载 `parts/` 下全部零件。直接发加工请使用 `STEP_加工零件包/`（46 个纯单件与拼版 STEP，不含任何电机模型）。
 
 ---
 
-## 全套纯加工 STEP 清单（共 45 个文件）
+## 全套纯加工 STEP 清单（共 46 个文件）
 
-### 1. 机身、外壳与新增结构件（`01_机身与外壳_Chassis/`，15 个）
+### 1. 机身、外壳与新增结构件（`01_机身与外壳_Chassis/`，16 个）
 
 | 零件预览 | 文件名 | 零件说明 | 推荐材质 / 工艺 | 整机数量 |
 | :---: | :--- | :--- | :--- | :---: |
@@ -33,6 +33,7 @@
 | <img src="STEP_加工零件包/previews/Rear_Panel_Al6061.jpg" width="130"> | [`Rear_Panel_Al6061.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Rear_Panel_Al6061.STEP) | **后板** | 6061 铝合金 CNC | 1 |
 | <img src="STEP_加工零件包/previews/Front_Panel_ABS_Black.jpg" width="130"> | [`Front_Panel_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Front_Panel_ABS_Black.STEP) | **前面板（屏幕面）** | 黑色 ABS（CNC / 打印） | 1 |
 | <img src="STEP_加工零件包/previews/Battery_Box_ABS_Black.jpg" width="130"> | [`Battery_Box_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Battery_Box_ABS_Black.STEP) | **内置电池仓**（适配 6S 3500 mAh `135×43×42 mm`） | 黑色 ABS | 1 |
+| <img src="STEP_加工零件包/previews/Battery_Lid_ABS_Black.jpg" width="130"> | [`Battery_Lid_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Battery_Lid_ABS_Black.STEP) | **电池仓盖** | 黑色 ABS | 1 |
 | <img src="STEP_加工零件包/previews/Center48_Inner_Support_G10_v2.jpg" width="130"> | [`Center48_Inner_Support_G10_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Center48_Inner_Support_G10_v2.STEP) | **双轴机内支撑套（绿色）**：OD 28 / ID 11.85 / L 20 mm，3×M3 端面攻丝底孔 + 底部 M3 顶丝孔 | FR4 / G10 玻璃纤维 CNC | 2 |
 | <img src="STEP_加工零件包/previews/Screen_Clamp_Block_ABS_v2.jpg" width="130"> | [`Screen_Clamp_Block_ABS_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Screen_Clamp_Block_ABS_v2.STEP) | **前板固定块（单件）**：33×10×9.6 mm，3.4 mm 腰槽 + 沉头避让 | 黑色 ABS | 4 |
 | <img src="STEP_加工零件包/previews/Screen_Clamp_Block_ABS_v2_4pcs.jpg" width="130"> | [`Screen_Clamp_Block_ABS_v2_4pcs.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Screen_Clamp_Block_ABS_v2_4pcs.STEP) | **前板固定块（4 件拼版）** | 黑色 ABS | 1 组 |
