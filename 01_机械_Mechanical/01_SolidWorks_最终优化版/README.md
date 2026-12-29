@@ -8,19 +8,19 @@
 01_SolidWorks_最终优化版/
 ├── Robot_WLR_Final.SLDASM          # 唯一最终整机总装（33 实例 / 28 零件全部指向 parts/，含后板双合页）
 ├── parts/                          # 全部 28 个 SolidWorks 零件（.SLDPRT）及自定义材料库
-├── STEP_加工零件包/                 # 全机 51 个纯单件无电机 STEP 加工包（含全套 4 款实机黑色 POM 轴套与 CNC 拼版）
+├── STEP_加工零件包/                 # 全机 45 个纯单件无电机 STEP 加工包（含全套 4 款实机黑色 POM 轴套与 CNC 拼版）
 │   ├── 01_机身与外壳_Chassis/       # 16 个机身面板、电池仓/盖、绿色玻纤套、ABS 固定块、双轴衬套与防撞滚轮
-│   ├── 02_轮腿连杆与齿轮_Legs/      # 33 个纯单件齿轮、主齿轮压盘、垫圈、同轴轴套、闭链连杆、轮毂与全套黑色 POM 轴套
+│   ├── 02_轮腿连杆与齿轮_Legs/      # 27 个纯单件齿轮、主齿轮压盘、垫圈、同轴轴套、闭链连杆、轮毂与全套黑色 POM 轴套
 │   ├── 03_CNC拼版参考_Nesting/      # 2 个 5 mm 腿部与 3 mm 铝板整板 CNC 拼版参考
 │   └── previews/                   # 全部加工件高清等轴测预览图
 └── README.md                       # 本说明文件
 ```
 
-> **打开方式**：下载整个 `01_SolidWorks_最终优化版/` 文件夹后，用 SolidWorks（2025 及以上）双击打开 `Robot_WLR_Final.SLDASM` 即可自动加载 `parts/` 下全部零件（全部 12 处闭链连杆关节已装配黑色 POM 台阶轴套与 304 M4 子母铆螺丝/垫片，48 条配合全绿可自由拖拽）。直接发加工请使用 `STEP_加工零件包/`（51 个纯单件与拼版 STEP，不含任何电机模型）。
+> **打开方式**：下载整个 `01_SolidWorks_最终优化版/` 文件夹后，用 SolidWorks（2025 及以上）双击打开 `Robot_WLR_Final.SLDASM` 即可自动加载 `parts/` 下全部零件（全部 12 处闭链连杆关节已装配黑色 POM 台阶轴套与 304 M4 子母铆螺丝/垫片，48 条配合全绿可自由拖拽）。直接发加工请使用 `STEP_加工零件包/`（45 个纯单件与拼版 STEP，不含任何电机模型）。
 
 ---
 
-## 全套纯加工 STEP 清单（共 51 个文件）
+## 全套纯加工 STEP 清单（共 45 个文件）
 
 ### 1. 机身、外壳与新增结构件（`01_机身与外壳_Chassis/`，16 个）
 
@@ -45,7 +45,7 @@
 
 ---
 
-### 2. 齿轮、同轴传动与轮腿连杆（`02_轮腿连杆与齿轮_Legs/`，33 个纯单件，已剥离全部电机）
+### 2. 齿轮、同轴传动与轮腿连杆（`02_轮腿连杆与齿轮_Legs/`，27 个纯单件，已剥离全部电机）
 
 #### 2.1 齿轮、压盘与同轴传动件
 
@@ -76,24 +76,18 @@
 | <img src="STEP_加工零件包/previews/Leg_Rod_C_29.jpg" width="130"> | [`Connecting_Rod_C_29.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Connecting_Rod_C_29.STEP) | **闭链短连杆 C**（厚 3.0 mm） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_Wheel_Tire.jpg" width="130"> | [`Wheel_Tire_OD80_W30.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Wheel_Tire_OD80_W30.STEP) | **聚氨酯轮胎 / 外轮圈**（OD 80 × 宽 30 mm） | 2 |
 
-#### 2.3 关节黑色 POM 连杆轴套、垫片与台阶销轴
+#### 2.3 关节黑色 POM 连杆轴套与 0.9 mm 薄垫圈
 
-> **连杆铰接紧固方式**：连杆之间的**4 款黑色 POM 轴套**（下表前 4 项，按实机 `.mcam` 精确 3D 实体还原）分别穿入主膝 `Ø15` 孔、摇杆 `Ø12` 孔与连杆 `Ø8` 孔并填满连杆间隙，中心通孔（`ID 3.91 mm`）使用 **304 不锈钢 M4 子母铆螺丝（对锁螺丝）对接锁紧**，**轴套两侧各垫 1 片 `304 M4×12×0.8` 不锈钢平垫片**（主膝 `Ø15` 与摇杆 `Ø12` 大孔处配合 `0.9 mm` `OD 27 / OD 24` 大垫圈），顺滑无旷量。
+> **连杆铰接紧固方式**：连杆之间的 **4 款黑色 POM 轴套**（按实机 `.mcam` 精确 3D 实体还原）分别穿入主膝 `Ø15` 孔、摇杆 `Ø12` 孔与连杆 `Ø8` 孔并填满连杆间隙，中心通孔（`ID 3.91 mm`）使用 **304 不锈钢 M4 子母铆螺丝（对锁螺丝）对接锁紧**，**轴套两侧各垫 1 片 `304 M4×12×0.8` 不锈钢平垫片**（主膝 `Ø15` 与摇杆 `Ø12` 大孔两侧配合 `0.9 mm` `OD 27 / OD 24` 大垫圈），顺滑无旷量。
 
 | 零件预览 | STEP 文件 | 零件说明 | 整机数量 |
 | :---: | :--- | :--- | :---: |
 | <img src="STEP_加工零件包/previews/Leg_Bushing_POM_Knee15.jpg" width="130"> | [`Bushing_POM_Knee_D14p98_OD27_L12p9.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Bushing_POM_Knee_D14p98_OD27_L12p9.STEP) | **主膝关节双头黑色 POM 轴套（`Leg_A` ↔ `Leg_B` Ø15 孔）**：两端 `OD 14.98`（5.2 / 3.7 mm）+ 中间大台肩 `OD 27.0×4.0 mm` 填满 4 mm 间隙，中心孔 `ID 3.91 mm`（总长 12.9 mm） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_Bushing_POM_Step11p98.jpg" width="130"> | [`Bushing_POM_Step11p98_OD24_ID4_L12.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Bushing_POM_Step11p98_OD24_ID4_L12.STEP) | **摇杆关节双头黑色 POM 轴套（`Leg_A` ↔ `Rocker_30` Ø12 孔）**：两端 `OD 11.98`（5.2 / 3.7 mm）+ 中间大台肩 `OD 24.0×4.0 mm`（与主膝轴套同为 4.0 mm 等厚），中心孔 `ID 3.91 mm`（总长 12.9 mm） | 2 |
-| <img src="STEP_加工零件包/previews/Leg_Bushing_POM_Step7p99.jpg" width="130"> | [`Bushing_POM_Step7p99_OD12_ID4_L12.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Bushing_POM_Step7p99_OD12_ID4_L12.STEP) | **连杆双头黑色 POM 轴套（Ø8 间隔关节）**：两端 `OD 7.99`（5.1 / 3.1 mm）+ 中间台肩 `OD 12.0×4.0 mm`，中心孔 `ID 3.91 mm`（总长 12.2 mm） | 2~4 |
-| <img src="STEP_加工零件包/previews/Leg_Bushing_POM_SingleStep7p99.jpg" width="130"> | [`Bushing_POM_SingleStep_D7p99_OD12_L9p1.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Bushing_POM_SingleStep_D7p99_OD12_L9p1.STEP) | **连杆单阶黑色 POM 轴套（Ø8 紧贴/限位关节）**：轴颈 `OD 7.985×5.1 mm` + 端肩 `OD 12.0×4.0 mm`，中心孔 `ID 3.91 mm`（总长 9.1 mm） | 4~6 |
-| <img src="STEP_加工零件包/previews/Leg_Joint_Lining.jpg" width="130"> | [`Joint_Lining_D10_L15p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Joint_Lining_D10_L15p5.STEP) | **关节黑色 POM 长衬套**（OD 10 × ID 4.1 × 长 15.5 mm，穿 M4 子母铆螺丝） | 2 |
-| <img src="STEP_加工零件包/previews/Leg_Rod_Shim.jpg" width="130"> | [`Connecting_Rod_Shim_D10_L11p6.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Connecting_Rod_Shim_D10_L11p6.STEP) | **连杆隔离台阶衬套**（OD 10 × 长 11.6 mm） | 2 |
-| <img src="STEP_加工零件包/previews/Leg_Joint_Compress.jpg" width="130"> | [`Joint_Compress_Washer_D12_T2.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Joint_Compress_Washer_D12_T2.STEP) | **关节压紧垫片**（OD 12 × 厚 2.0 mm） | 4 |
-| <img src="STEP_加工零件包/previews/Leg_Joint_StepPin.jpg" width="130"> | [`Joint_StepPin_D11_L9p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Joint_StepPin_D11_L9p5.STEP) | **关节台阶销轴**（OD 11 × 长 9.5 mm） | 4 |
-| <img src="STEP_加工零件包/previews/Leg_Joint_Retainer_D11.jpg" width="130"> | [`Joint_Retainer_D11_T1p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Joint_Retainer_D11_T1p5.STEP) | **销轴限位挡圈 D11**（OD 11 × 厚 1.5 mm） | 2 |
-| <img src="STEP_加工零件包/previews/Leg_Joint_Retainer_D7.jpg" width="130"> | [`Joint_Retainer_D7_T1p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Joint_Retainer_D7_T1p5.STEP) | **销轴限位挡圈 D7**（OD 7 × 厚 1.5 mm） | 2 |
-| <img src="STEP_加工零件包/previews/Leg_Washer_T0p9_ID4_OD24.jpg" width="130"> | [`Washer_T0p9_ID4_OD24.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Washer_T0p9_ID4_OD24.STEP) | **0.9 mm 薄垫圈（小）**（中心孔 Ø4 / 外径 Ø24 × 厚 0.9 mm，防连杆/齿轮干涉） | 按需（约 4~8） |
-| <img src="STEP_加工零件包/previews/Leg_Washer_T0p9_ID4_OD27.jpg" width="130"> | [`Washer_T0p9_ID4_OD27.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Washer_T0p9_ID4_OD27.STEP) | **0.9 mm 薄垫圈（大）**（中心孔 Ø4 / 外径 Ø27 × 厚 0.9 mm，防连杆/齿轮干涉） | 按需（约 4~8） |
+| <img src="STEP_加工零件包/previews/Leg_Bushing_POM_Step7p99.jpg" width="130"> | [`Bushing_POM_Step7p99_OD12_ID4_L12.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Bushing_POM_Step7p99_OD12_ID4_L12.STEP) | **连杆双头黑色 POM 轴套（`S / C / E` Ø8 关节）**：两端 `OD 7.99`（5.1 / 3.1 mm）+ 中间台肩 `OD 12.0×4.0 mm`，中心孔 `ID 3.91 mm`（总长 12.2 mm） | 6 |
+| <img src="STEP_加工零件包/previews/Leg_Bushing_POM_SingleStep7p99.jpg" width="130"> | [`Bushing_POM_SingleStep_D7p99_OD12_L9p1.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Bushing_POM_SingleStep_D7p99_OD12_L9p1.STEP) | **连杆单阶黑色 POM 轴套（`D` 小腿 `Ø8` ↔ 连杆 A `Ø4.1` 关节）**：轴颈 `OD 7.985×5.1 mm` + 端肩 `OD 12.0×4.0 mm`，中心孔 `ID 3.91 mm`（总长 9.1 mm） | 2 |
+| <img src="STEP_加工零件包/previews/Leg_Washer_T0p9_ID4_OD24.jpg" width="130"> | [`Washer_T0p9_ID4_OD24.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Washer_T0p9_ID4_OD24.STEP) | **0.9 mm 薄垫圈（摇杆 `Ø12` 孔用）**：中心孔 Ø4 / 外径 Ø24 × 厚 0.9 mm | 4 |
+| <img src="STEP_加工零件包/previews/Leg_Washer_T0p9_ID4_OD27.jpg" width="130"> | [`Washer_T0p9_ID4_OD27.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Washer_T0p9_ID4_OD27.STEP) | **0.9 mm 薄垫圈（主膝 `Ø15` 孔用）**：中心孔 Ø4 / 外径 Ø27 × 厚 0.9 mm | 4 |
 
 ---
 
