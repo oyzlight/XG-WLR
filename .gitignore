@@ -1,0 +1,18 @@
+# SolidWorks temporary lock files & backups
+~$*
+*.bak
+*.err
+*.tmp
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Large precompiled Windows executables (published in GitHub Releases instead)
+*.exe
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
