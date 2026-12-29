@@ -7,6 +7,18 @@
 
 ---
 
+## 快速索引目录
+
+| 分类 | 直达超链接 |
+| :--- | :--- |
+| **SolidWorks (SW)** | [SW 总目录](01_机械_Mechanical/01_SolidWorks_最终优化版/) · [零干涉整机总成 `.SLDASM`](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_CNC_battery135_v2_Preview.SLDASM) · [可动联动总成 `.SLDASM`](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_CNC_battery135_MOVABLE.SLDASM) · [发加工 STEP 包](01_机械_Mechanical/01_SolidWorks_最终优化版/updated_20261228/) · [零件库 `parts/`](01_机械_Mechanical/01_SolidWorks_最终优化版/parts/) |
+| **URDF 模型** | [`robot.urdf`](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/robot.urdf) · [URDF 完整归档 `.zip`](01_机械_Mechanical/02_URDF与USD模型/Robot_CNC_battery135_MOVABLE_corrected_tree_URDF.zip) · [URDF 分组说明](01_机械_Mechanical/02_URDF与USD模型/URDF分组说明.md) |
+| **USD 模型 (Isaac Lab)** | [双侧闭环 `robot_both_legs_closed.usd`](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/robot_both_legs_closed.usd) · [基础 `robot.usd`](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/robot.usd) · [全部 USD 与 Mesh 目录](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/) · [闭环联动说明](01_机械_Mechanical/02_URDF与USD模型/统一姿态与闭环联动说明.md) |
+| **机械配图与视频** | [结构图片与演示视频目录](01_机械_Mechanical/03_配图与爆炸演示视频/) · [整机质量核对报告](01_机械_Mechanical/01_SolidWorks_最终优化版/质量核对报告.md) |
+| **模块与章节跳转** | [整机结构预览](#整机结构预览最终优化版) · [3D 爆炸与安装演示视频](#3-3d-爆炸与安装演示视频内嵌播放) · [仓库目录结构](#仓库目录结构) · [整机核心参数](#整机核心参数与加工配件) · [硬件目录（待上传）](02_硬件_Hardware/) · [软件目录（待上传）](03_软件_Software/) · [致谢与参考](#致谢与参考acknowledgements) |
+
+---
+
 ## 整机结构预览（最终优化版）
 
 ### 1. 机身俯视与前上等轴测特写
