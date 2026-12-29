@@ -1,0 +1,1631 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="Robot_CNC_battery135_MOVABLE">
+  <material name="aluminum_6061">
+    <color rgba="0.76 0.78 0.80 1" />
+  </material>
+  <material name="matte_black">
+    <color rgba="0.065 0.065 0.065 1" />
+  </material>
+  <material name="tyre_light_green">
+    <color rgba="0.65 0.85 0.48 1" />
+  </material>
+  <link name="base">
+    <inertial>
+      <origin xyz="-0.000413467101 7.60493685999912e-05 0.131502149446" rpy="1.5707963267949 0 0" />
+      <mass value="2.27912496" />
+      <inertia ixx="0.00926064958" ixy="-2.45356897e-05" ixz="1.51197622e-05" iyy="0.0133461807" iyz="7.06660236e-07" izz="0.00657817824" />
+    </inertial>
+    <collision>
+      <origin xyz="0 0 0.171272456646" rpy="1.5707963267949 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/base_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.171272456646" rpy="1.5707963267949 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/base_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.171272456646" rpy="1.5707963267949 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/base_10.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.171272456646" rpy="1.5707963267949 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/base_11.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.171272456646" rpy="1.5707963267949 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/base_2.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.171272456646" rpy="1.5707963267949 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/base_3.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.171272456646" rpy="1.5707963267949 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/base_4.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.171272456646" rpy="1.5707963267949 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/base_5.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.171272456646" rpy="1.5707963267949 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/base_6.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.171272456646" rpy="1.5707963267949 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/base_7.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.171272456646" rpy="1.5707963267949 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/base_8.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.171272456646" rpy="1.5707963267949 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/base_9.stl" />
+      </geometry>
+    </collision>
+    <visual name="base_aluminum">
+      <origin xyz="0 0 0.171272456646" rpy="1.5707963267949 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/base_aluminum.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <visual name="base_front_panel">
+      <origin xyz="0 0 0.171272456646" rpy="1.5707963267949 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/base_front_panel.stl" />
+      </geometry>
+      <material name="matte_black" />
+    </visual>
+  </link>
+  <link name="link1">
+    <inertial>
+      <origin xyz="2.72439994176e-10 -6.58213000077e-09 0.1771880689" rpy="0 0 0" />
+      <mass value="0.0764827788" />
+      <inertia ixx="2.23462449e-05" ixy="-6.19870003e-13" ixz="-1.49823609e-13" iyy="2.23462451e-05" iyz="-1.88478108e-13" izz="1.71560614e-05" />
+    </inertial>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link1_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link1_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link1_2.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link1_3.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link1_4.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link1_5.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link1_6.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link1_7.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link1_8.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link1_9.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link1_10.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link1_11.stl" />
+      </geometry>
+    </collision>
+    <visual name="link1_aluminum">
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link1_aluminum.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <visual name="link1_gear">
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link1_gear.stl" />
+      </geometry>
+      <material name="matte_black" />
+    </visual>
+  </link>
+  <link name="link10">
+    <inertial>
+      <origin xyz="1.72439999779e-10 6.617870002e-09 0.0067850281" rpy="0 0 0" />
+      <mass value="0.0764827788" />
+      <inertia ixx="2.24163905e-05" ixy="7.1668953e-13" ixz="8.05609161e-14" iyy="2.24163909e-05" iyz="-2.33413803e-13" izz="1.71560614e-05" />
+    </inertial>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link10_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link10_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link10_2.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link10_3.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link10_4.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link10_5.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link10_6.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link10_7.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link10_8.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link10_9.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link10_10.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link10_11.stl" />
+      </geometry>
+    </collision>
+    <visual name="link10_aluminum">
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link10_aluminum.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <visual name="link10_gear">
+      <origin xyz="0.0458111248724 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link10_gear.stl" />
+      </geometry>
+      <material name="matte_black" />
+    </visual>
+  </link>
+  <link name="link11">
+    <inertial>
+      <origin xyz="-5.42767999989e-09 2.51788000172e-09 0.0033323135" rpy="0 0 0" />
+      <mass value="0.080391992" />
+      <inertia ixx="3.00526974e-05" ixy="-4.13318823e-14" ixz="3.82114531e-13" iyy="3.00526975e-05" iyz="-8.92092725e-14" izz="1.72092113e-05" />
+    </inertial>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link11_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link11_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link11_2.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link11_3.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link11_4.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link11_5.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link11_6.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link11_7.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link11_8.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link11_9.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link11_10.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link11_11.stl" />
+      </geometry>
+    </collision>
+    <visual name="link11_aluminum">
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link11_aluminum.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <visual name="link11_gear">
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link11_gear.stl" />
+      </geometry>
+      <material name="matte_black" />
+    </visual>
+  </link>
+  <link name="link12">
+    <inertial>
+      <origin xyz="0.00292591856232 -0.0006316164 -0.212604867" rpy="0 0 0" />
+      <mass value="0.0403627217" />
+      <inertia ixx="9.7558816e-06" ixy="8.25705342e-07" ixz="1.99530575e-06" iyy="1.34026876e-05" iyz="-4.30722342e-07" izz="1.35452273e-05" />
+    </inertial>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link12_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link12_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link12_2.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link12_3.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link12_4.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link12_5.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link12_6.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link12_7.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link12_8.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link12_9.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link12_10.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link12_11.stl" />
+      </geometry>
+    </collision>
+    <visual name="link12_aluminum">
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link12_aluminum.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <visual name="link12_gear">
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link12_gear.stl" />
+      </geometry>
+      <material name="matte_black" />
+    </visual>
+  </link>
+  <link name="link13">
+    <inertial>
+      <origin xyz="-0.0229258863277 -0.0132432098 -0.218221824" rpy="0 0 0" />
+      <mass value="0.0653988896" />
+      <inertia ixx="3.75742666e-05" ixy="-4.05695991e-05" ixz="-7.32427624e-06" iyy="8.46107741e-05" iyz="-4.22906172e-06" izz="0.000118070172" />
+    </inertial>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link13_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link13_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link13_2.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link13_3.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link13_4.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link13_5.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link13_6.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link13_7.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link13_8.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link13_9.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link13_10.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link13_11.stl" />
+      </geometry>
+    </collision>
+    <visual name="link13_aluminum">
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link13_aluminum.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <visual name="link13_gear">
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link13_gear.stl" />
+      </geometry>
+      <material name="matte_black" />
+    </visual>
+  </link>
+  <link name="link14">
+    <inertial>
+      <origin xyz="0.0151014840911 -0.00582077621133 -0.006372496" rpy="0 0 0" />
+      <mass value="0.0247513582" />
+      <inertia ixx="8.96847897e-06" ixy="1.02584121e-05" ixz="6.60685737e-08" iyy="1.49841388e-05" iyz="-4.3511678e-08" izz="2.38119932e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0433280192911 0.0349442590887 0.1237" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link14.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 0.1237" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link14_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 0.1237" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link14_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 0.1237" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link14_2.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 0.1237" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link14_3.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 0.1237" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link14_4.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 0.1237" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link14_5.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 0.1237" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link14_6.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 0.1237" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link14_7.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 0.1237" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link14_8.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 0.1237" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link14_9.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 0.1237" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link14_10.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 0.1237" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link14_11.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link15">
+    <inertial>
+      <origin xyz="-0.0189297689847 -0.0233312018574 -0.0015" rpy="0 0 0" />
+      <mass value="0.00601276953" />
+      <inertia ixx="1.50665207e-06" ixy="-1.28630768e-06" ixz="5.31162356e-23" iyy="1.25243584e-06" iyz="7.6083337e-23" izz="2.75006876e-06" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.0488796073847 0.0205503743426 0.1325" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link15.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <collision>
+      <origin xyz="-0.0488796073847 0.0205503743426 0.1325" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link15_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0488796073847 0.0205503743426 0.1325" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link15_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0488796073847 0.0205503743426 0.1325" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link15_2.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link16">
+    <inertial>
+      <origin xyz="-0.0282504037023 -0.0138556865523 -0.0085" rpy="0 0 0" />
+      <mass value="0.00631297934" />
+      <inertia ixx="7.67916558e-07" ixy="-1.21154773e-06" ixz="2.04684057e-22" iyy="2.25276096e-06" iyz="1.43981916e-22" izz="3.01120805e-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0633647237977 0.00624703844775 0.1275" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link16.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <collision>
+      <origin xyz="0.0633647237977 0.00624703844775 0.1275" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link16_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0633647237977 0.00624703844775 0.1275" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link16_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0633647237977 0.00624703844775 0.1275" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link16_2.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link17">
+    <inertial>
+      <origin xyz="0.107380609293 -0.0623964310048 -0.031841982" rpy="0 0 0" />
+      <mass value="0.42260486" />
+      <inertia ixx="0.000283960466" ixy="0.000152969052" ixz="4.39664905e-05" iyy="0.000435324354" iyz="-2.67524066e-05" izz="0.000564921473" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0953281045935 0.0648773699952 0.1155" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link17.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 0.1155" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link17_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 0.1155" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link17_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 0.1155" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link17_2.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 0.1155" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link17_3.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 0.1155" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link17_4.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 0.1155" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link17_5.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 0.1155" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link17_6.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 0.1155" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link17_7.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 0.1155" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link17_8.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 0.1155" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link17_9.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 0.1155" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link17_10.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 0.1155" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link17_11.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link18">
+    <inertial>
+      <origin xyz="-1.93799976067e-11 -3.60199980953e-10 0.015" rpy="0 0 0" />
+      <mass value="0.0468675358" />
+      <inertia ixx="3.58067974e-05" ixy="-4.03187683e-21" ixz="-3.08897868e-19" iyy="3.58067974e-05" iyz="6.95278929e-20" izz="6.45834644e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.0187220654194 0.13133456464 0.172" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link18.stl" />
+      </geometry>
+      <material name="tyre_light_green" />
+    </visual>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 0.172" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link18_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 0.172" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link18_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 0.172" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link18_2.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 0.172" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link18_3.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 0.172" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link18_4.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 0.172" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link18_5.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 0.172" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link18_6.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 0.172" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link18_7.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 0.172" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link18_8.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 0.172" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link18_9.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 0.172" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link18_10.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 0.172" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link18_11.stl" />
+      </geometry>
+    </collision>
+    <visual name="link18_rotation_mark">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link18_rotation_mark.stl" />
+      </geometry>
+      <material name="matte_black" />
+    </visual>
+  </link>
+  <link name="link2">
+    <inertial>
+      <origin xyz="-5.42767999989e-09 2.51788000172e-09 0.1807809797" rpy="0 0 0" />
+      <mass value="0.080391992" />
+      <inertia ixx="3.04612286e-05" ixy="-4.13318914e-14" ixz="-3.73086078e-13" iyy="3.04612286e-05" iyz="8.56916317e-14" izz="1.72092113e-05" />
+    </inertial>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link2_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link2_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link2_2.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link2_3.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link2_4.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link2_5.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link2_6.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link2_7.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link2_8.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link2_9.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link2_10.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link2_11.stl" />
+      </geometry>
+    </collision>
+    <visual name="link2_aluminum">
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link2_aluminum.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <visual name="link2_gear">
+      <origin xyz="-0.0458218951277 0.0386749019179 0.092" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link2_gear.stl" />
+      </geometry>
+      <material name="matte_black" />
+    </visual>
+  </link>
+  <link name="link3">
+    <inertial>
+      <origin xyz="0.00292593878232 -0.0006316129 0.013604867" rpy="0 0 0" />
+      <mass value="0.0403627217" />
+      <inertia ixx="9.75588173e-06" ixy="8.25705047e-07" ixz="-1.99530572e-06" iyy="1.34026874e-05" iyz="4.30722455e-07" izz="1.35452273e-05" />
+    </inertial>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link3_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link3_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link3_2.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link3_3.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link3_4.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link3_5.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link3_6.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link3_7.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link3_8.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link3_9.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link3_10.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link3_11.stl" />
+      </geometry>
+    </collision>
+    <visual name="link3_aluminum">
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link3_aluminum.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <visual name="link3_gear">
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link3_gear.stl" />
+      </geometry>
+      <material name="matte_black" />
+    </visual>
+  </link>
+  <link name="link4">
+    <inertial>
+      <origin xyz="-0.0229258929277 -0.0132431983 0.019221824" rpy="0 0 0" />
+      <mass value="0.0653988891" />
+      <inertia ixx="3.75742523e-05" ixy="-4.05695913e-05" ixz="7.32428367e-06" iyy="8.46107896e-05" iyz="4.22904923e-06" izz="0.000118070174" />
+    </inertial>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link4_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link4_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link4_2.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link4_3.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link4_4.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link4_5.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link4_6.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link4_7.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link4_8.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link4_9.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link4_10.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link4_11.stl" />
+      </geometry>
+    </collision>
+    <visual name="link4_aluminum">
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link4_aluminum.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <visual name="link4_gear">
+      <origin xyz="-5.3851276762e-06 0.01 -0.0995" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link4_gear.stl" />
+      </geometry>
+      <material name="matte_black" />
+    </visual>
+  </link>
+  <link name="link5">
+    <inertial>
+      <origin xyz="0.0151014840911 -0.00582077621126 0.000772496" rpy="0 0 0" />
+      <mass value="0.0247513582" />
+      <inertia ixx="8.96847897e-06" ixy="1.02584121e-05" ixz="-6.60685737e-08" iyy="1.49841388e-05" iyz="4.3511678e-08" izz="2.38119932e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0433280192911 0.0349442590887 -0.1293" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link5.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 -0.1293" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link5_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 -0.1293" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link5_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 -0.1293" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link5_2.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 -0.1293" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link5_3.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 -0.1293" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link5_4.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 -0.1293" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link5_5.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 -0.1293" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link5_6.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 -0.1293" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link5_7.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 -0.1293" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link5_8.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 -0.1293" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link5_9.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 -0.1293" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link5_10.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0433280192911 0.0349442590887 -0.1293" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link5_11.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link6">
+    <inertial>
+      <origin xyz="-0.0189297689847 -0.0233312018574 0.0065" rpy="0 0 0" />
+      <mass value="0.00601276953" />
+      <inertia ixx="1.50665207e-06" ixy="-1.28630768e-06" ixz="1.03463509e-23" iyy="1.25243584e-06" iyz="-2.67384425e-23" izz="2.75006876e-06" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.0488796073847 0.0205503743426 -0.1275" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link6.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <collision>
+      <origin xyz="-0.0488796073847 0.0205503743426 -0.1275" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link6_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0488796073847 0.0205503743426 -0.1275" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link6_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0488796073847 0.0205503743426 -0.1275" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link6_2.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link7">
+    <inertial>
+      <origin xyz="-0.0282504037024 -0.0138556865522 0.0035000000954" rpy="0 0 0" />
+      <mass value="0.00631297934" />
+      <inertia ixx="7.67916558e-07" ixy="-1.21154773e-06" ixz="-1.05962682e-21" iyy="2.25276096e-06" iyz="-6.04315641e-22" izz="3.01120805e-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0633647237976 0.00624703844779 -0.132499999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link7.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <collision>
+      <origin xyz="0.0633647237976 0.00624703844779 -0.132499999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link7_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0633647237976 0.00624703844779 -0.132499999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link7_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0633647237976 0.00624703844779 -0.132499999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link7_2.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link8">
+    <inertial>
+      <origin xyz="0.107380609294 -0.0623964310048 0.021841982" rpy="0 0 0" />
+      <mass value="0.42260486" />
+      <inertia ixx="0.000283960466" ixy="0.000152969052" ixz="-4.39664905e-05" iyy="0.000435324354" iyz="2.67524066e-05" izz="0.000564921473" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0953281045935 0.0648773699952 -0.1255" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link8.stl" />
+      </geometry>
+      <material name="aluminum_6061" />
+    </visual>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 -0.1255" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link8_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 -0.1255" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link8_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 -0.1255" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link8_2.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 -0.1255" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link8_3.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 -0.1255" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link8_4.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 -0.1255" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link8_5.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 -0.1255" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link8_6.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 -0.1255" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link8_7.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 -0.1255" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link8_8.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 -0.1255" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link8_9.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 -0.1255" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link8_10.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0953281045935 0.0648773699952 -0.1255" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link8_11.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link9">
+    <inertial>
+      <origin xyz="-1.93699986606e-11 -3.60099977614e-10 -0.0149999999046" rpy="0 0 0" />
+      <mass value="0.0468675358" />
+      <inertia ixx="3.58067974e-05" ixy="-6.22569216e-21" ixz="3.09846545e-19" iyy="3.58067974e-05" iyz="-7.23739236e-20" izz="6.45834644e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.0187220654194 0.13133456464 -0.171999999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link9.stl" />
+      </geometry>
+      <material name="tyre_light_green" />
+    </visual>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 -0.171999999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link9_0.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 -0.171999999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link9_1.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 -0.171999999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link9_2.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 -0.171999999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link9_3.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 -0.171999999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link9_4.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 -0.171999999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link9_5.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 -0.171999999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link9_6.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 -0.171999999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link9_7.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 -0.171999999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link9_8.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 -0.171999999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link9_9.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 -0.171999999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link9_10.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0187220654194 0.13133456464 -0.171999999905" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/link9_11.stl" />
+      </geometry>
+    </collision>
+    <visual name="link9_rotation_mark">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/link9_rotation_mark.stl" />
+      </geometry>
+      <material name="matte_black" />
+    </visual>
+  </link>
+  <joint name="link1_joint" type="continuous">
+    <origin xyz="-0.0458111248724 0.092 0.1325975547281" rpy="1.5707963267949 0 0" />
+    <parent link="base" />
+    <child link="link1" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="link2_joint" type="continuous">
+    <origin xyz="0.0458218951277 0.092 0.1325975547281" rpy="1.5707963267949 0 0" />
+    <parent link="base" />
+    <child link="link2" />
+    <axis xyz="7.5564246554e-29 1.77197880835e-28 1" />
+  </joint>
+  <joint name="link3_joint" type="revolute">
+    <origin xyz="5.3851276762e-06 -0.0995 0.161272456646" rpy="1.5707963267949 0 0" />
+    <parent link="base" />
+    <child link="link3" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-3.14159" upper="3.14159" effort="100" velocity="12.5663706143592" />
+    <mimic joint="link1_joint" multiplier="1" offset="0" />
+  </joint>
+  <joint name="link4_joint" type="revolute">
+    <origin xyz="5.3851276762e-06 -0.0995 0.161272456646" rpy="1.5707963267949 0 0" />
+    <parent link="base" />
+    <child link="link4" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-3.14159" upper="3.14159" effort="100" velocity="12.5663706143592" />
+    <mimic joint="link2_joint" multiplier="1" offset="0" />
+  </joint>
+  <joint name="link5_joint" type="revolute">
+    <origin xyz="-0.0433334044187 -0.0249442590887 0.0298" rpy="0 0 0" />
+    <parent link="link4" />
+    <child link="link5" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-3.14159" upper="3.14159" effort="100" velocity="1000" />
+  </joint>
+  <joint name="link6_joint" type="revolute">
+    <origin xyz="0.048874222257 -0.0105503743426 0.028" rpy="0 0 0" />
+    <parent link="link3" />
+    <child link="link6" />
+    <axis xyz="-2.88042056452e-16 1.22115634734e-15 1" />
+    <limit lower="-3.14159" upper="3.14159" effort="100" velocity="1000" />
+  </joint>
+  <joint name="link7_joint" type="revolute">
+    <origin xyz="-0.0200367045066 0.0286972206409 0.0031999999046" rpy="0 0 0" />
+    <parent link="link5" />
+    <child link="link7" />
+    <axis xyz="2.32586469937e-16 3.60331027118e-16 -1" />
+    <limit lower="-3.14159" upper="3.14159" effort="100" velocity="1000" />
+  </joint>
+  <joint name="link8_joint" type="revolute">
+    <origin xyz="-0.0953334897212 -0.0548773699952 0.026" rpy="0 0 0" />
+    <parent link="link4" />
+    <child link="link8" />
+    <axis xyz="3.02587069496e-16 -2.95076456456e-16 -1" />
+    <limit lower="-3.14159" upper="3.14159" effort="100" velocity="1000" />
+  </joint>
+  <joint name="link9_joint" type="continuous">
+    <origin xyz="0.114050170013 -0.0664571946447 0.0464999999046" rpy="0 0 0" />
+    <parent link="link8" />
+    <child link="link9" />
+    <axis xyz="3.09500476042e-16 -3.00121467892e-16 -1" />
+  </joint>
+  <joint name="link10_joint" type="continuous">
+    <origin xyz="-0.0458111248724 0.092 0.1325975547281" rpy="1.5707963267949 0 0" />
+    <parent link="base" />
+    <child link="link10" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="link11_joint" type="continuous">
+    <origin xyz="0.0458218951277 0.092 0.1325975547281" rpy="1.5707963267949 0 0" />
+    <parent link="base" />
+    <child link="link11" />
+    <axis xyz="7.5564246554e-29 1.77197880835e-28 1" />
+  </joint>
+  <joint name="link12_joint" type="revolute">
+    <origin xyz="5.3851276762e-06 -0.0995 0.161272456646" rpy="1.5707963267949 0 0" />
+    <parent link="base" />
+    <child link="link12" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-3.14159" upper="3.14159" effort="100" velocity="12.5663706143592" />
+    <mimic joint="link10_joint" multiplier="1" offset="0" />
+  </joint>
+  <joint name="link13_joint" type="revolute">
+    <origin xyz="5.3851276762e-06 -0.0995 0.161272456646" rpy="1.5707963267949 0 0" />
+    <parent link="base" />
+    <child link="link13" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-3.14159" upper="3.14159" effort="100" velocity="12.5663706143592" />
+    <mimic joint="link11_joint" multiplier="1" offset="0" />
+  </joint>
+  <joint name="link14_joint" type="revolute">
+    <origin xyz="-0.0433334044188 -0.0249442590887 -0.2232" rpy="0 0 0" />
+    <parent link="link13" />
+    <child link="link14" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-3.14159" upper="3.14159" effort="100" velocity="1000" />
+  </joint>
+  <joint name="link15_joint" type="revolute">
+    <origin xyz="0.048874222257 -0.0105503743426 -0.232" rpy="0 0 0" />
+    <parent link="link12" />
+    <child link="link15" />
+    <axis xyz="-4.65743182387e-16 7.19502926648e-16 1" />
+    <limit lower="-3.14159" upper="3.14159" effort="100" velocity="1000" />
+  </joint>
+  <joint name="link16_joint" type="revolute">
+    <origin xyz="-0.0200367045066 0.0286972206409 -0.0038" rpy="0 0 0" />
+    <parent link="link14" />
+    <child link="link16" />
+    <axis xyz="5.2018717521e-17 -1.10867717818e-16 -1" />
+    <limit lower="-3.14159" upper="3.14159" effort="100" velocity="1000" />
+  </joint>
+  <joint name="link17_joint" type="revolute">
+    <origin xyz="-0.0953334897212 -0.0548773699952 -0.215" rpy="0 0 0" />
+    <parent link="link13" />
+    <child link="link17" />
+    <axis xyz="6.64510299123e-15 3.60320433465e-16 -1" />
+    <limit lower="-3.14159" upper="3.14159" effort="100" velocity="1000" />
+  </joint>
+  <joint name="link18_joint" type="continuous">
+    <origin xyz="0.114050170013 -0.0664571946446 -0.0565" rpy="0 0 0" />
+    <parent link="link17" />
+    <child link="link18" />
+    <axis xyz="-1.87902959412e-16 -4.52387050069e-16 1" />
+  </joint>
+</robot>
