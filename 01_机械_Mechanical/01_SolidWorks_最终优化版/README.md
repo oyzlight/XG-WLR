@@ -49,10 +49,13 @@
 
 #### 2.1 齿轮、压盘与同轴传动件
 
+> [!IMPORTANT]
+> **前后髋齿轮高低位置提醒**：实机装配为 **前髋 = 矮齿轮（`HIP_1` / `Input_A`，内层 `12.5 mm`）**、**后髋 = 高齿轮（`HIP_2` / `Input_B`，外层 `21.4 mm` 光滑圆柱加长齿）**。`Robot_WLR_Final.SLDASM` 中前后面板方向与实机互为前后镜像，发加工与装机接线请严格按「前矮后高」对应 `HIP_1 / HIP_2`。
+
 | 零件预览 | STEP 文件 | 零件说明 | 整机数量 |
 | :---: | :--- | :--- | :---: |
-| <img src="STEP_加工零件包/previews/Leg_Gear_Input_A.jpg" width="130"> | [`Gear_Input_A_27T_T12p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Input_A_27T_T12p5.STEP) | **内层主动齿轮 A**（27 齿，厚 12.5 mm，一体圆柱直连电机） | 2 |
-| <img src="STEP_加工零件包/previews/Leg_Gear_Input_B_Integral.jpg" width="130"> | [`Gear_Input_B_Integral_27T_L21p4.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Input_B_Integral_27T_L21p4.STEP) | **外层一体加长主动齿轮 B**（27 齿，圆柱凸台一体拉伸至电机输出面，总长 21.4 mm） | 2 |
+| <img src="STEP_加工零件包/previews/Leg_Gear_Input_A.jpg" width="130"> | [`Gear_Input_A_27T_T12p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Input_A_27T_T12p5.STEP) | **前髋矮主动齿轮（内层 27 齿，`HIP_1` / `Input_A`）**：厚 12.5 mm，一体圆柱直连电机 | 2 |
+| <img src="STEP_加工零件包/previews/Leg_Gear_Input_B_Integral.jpg" width="130"> | [`Gear_Input_B_Integral_27T_L21p4.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Input_B_Integral_27T_L21p4.STEP) | **后髋高主动齿轮（外层 27 齿，`HIP_2` / `Input_B`）**：`OD 35 mm` 光滑圆柱凸台一体拉伸至电机输出面，总长 21.4 mm | 2 |
 | <img src="STEP_加工零件包/previews/Leg_RearMotor_DriveGear_T11.jpg" width="130"> | [`RearMotor_DriveGear_27T_T11.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/RearMotor_DriveGear_27T_T11.STEP) | **实机驱动齿（11 mm 凸台版）**（27 齿，厚 11.0 mm，来自实机配件包） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_Gear_Output_A.jpg" width="130"> | [`Gear_Output_A_Inner_27T_T8.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Output_A_Inner_27T_T8.STEP) | **内侧从动输出齿轮 A**（27 齿，厚 8.0 mm） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_Gear_Output_B.jpg" width="130"> | [`Gear_Output_B_Outer_27T_T12p6.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Output_B_Outer_27T_T12p6.STEP) | **外侧从动输出齿轮 B**（27 齿，厚 12.6 mm） | 2 |
