@@ -1,0 +1,54 @@
+#usda 1.0
+(
+    defaultPrim = "Robot_CNC_battery135_MOVABLE"
+    subLayers = [@./robot_wlr_closed_loop.usd@]
+)
+
+over "Robot_CNC_battery135_MOVABLE"
+{
+    # Keep the original visuals, inertial properties, and joint geometry.
+    # Fit each cylinder to the outer radius and width of the original tread collision.
+    over "link9"
+    {
+        over "collisions" (
+            active = false
+        )
+        {
+        }
+
+        def Cylinder "TreadCollider" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            float3[] extent = [(-0.040000756, -0.040000756, -0.015), (0.040000756, 0.040000756, 0.015)]
+            double height = 0.03000000119209293
+            double radius = 0.04000075575475366
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.015000000596046434)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    over "link18"
+    {
+        over "collisions" (
+            active = false
+        )
+        {
+        }
+
+        def Cylinder "TreadCollider" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            float3[] extent = [(-0.040000664, -0.040000664, -0.015), (0.040000664, 0.040000664, 0.015)]
+            double height = 0.030000001192092923
+            double radius = 0.0400006638574678
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, 0.015000000596046462)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+}

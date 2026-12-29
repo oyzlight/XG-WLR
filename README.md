@@ -12,8 +12,8 @@
 | 分类 | 直达超链接 |
 | :--- | :--- |
 | **SolidWorks (SW)** | [SW 总目录](01_机械_Mechanical/01_SolidWorks_最终优化版/) · [最终完整总装 `Robot_WLR_Final.SLDASM`](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_WLR_Final.SLDASM) · [全套 44 件纯加工 STEP 包（含图解清单）](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) · [全部零件 `parts/`](01_机械_Mechanical/01_SolidWorks_最终优化版/parts/) |
-| **URDF 模型** | [`robot.urdf`](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/robot.urdf) · [URDF 完整归档 `.zip`](01_机械_Mechanical/02_URDF与USD模型/Robot_CNC_battery135_MOVABLE_corrected_tree_URDF.zip) · [URDF 分组说明](01_机械_Mechanical/02_URDF与USD模型/URDF分组说明.md) |
-| **USD 模型 (Isaac Lab)** | [双侧闭环 `robot_both_legs_closed.usd`](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/robot_both_legs_closed.usd) · [基础 `robot.usd`](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/robot.usd) · [全部 USD 与 Mesh 目录](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/) · [闭环联动说明](01_机械_Mechanical/02_URDF与USD模型/统一姿态与闭环联动说明.md) |
+| **URDF 模型** | [`robot.urdf`](01_机械_Mechanical/02_URDF与USD模型/URDF/robot.urdf) · [URDF 与网格目录 `URDF/`](01_机械_Mechanical/02_URDF与USD模型/URDF/) · [URDF/USD 结构与闭环说明](01_机械_Mechanical/02_URDF与USD模型/README.md) |
+| **USD 模型 (Isaac Lab)** | [最终训练入口 `robot_wlr_range_checked.usda`](01_机械_Mechanical/02_URDF与USD模型/USD_IsaacLab/robot_wlr_range_checked.usda) · [自包含闭环 `robot_wlr_closed_loop.usd`](01_机械_Mechanical/02_URDF与USD模型/USD_IsaacLab/robot_wlr_closed_loop.usd) · [USD 目录](01_机械_Mechanical/02_URDF与USD模型/USD_IsaacLab/) |
 | **机械配图与视频** | [结构图片与演示视频目录](01_机械_Mechanical/03_配图与爆炸演示视频/) · [装配与质量说明](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) |
 | **模块与章节跳转** | [整机结构预览](#整机结构预览最终优化版) · [3D 爆炸与安装演示视频](#3-3d-爆炸与安装演示视频内嵌播放) · [仓库目录结构](#仓库目录结构) · [整机核心参数](#整机核心参数与加工配件) · [硬件目录（待上传）](02_硬件_Hardware/) · [软件目录（待上传）](03_软件_Software/) · [致谢与参考](#致谢与参考acknowledgements) |
 
@@ -62,11 +62,10 @@
 │   ├── parts/                      # 全部 SolidWorks 零件（.SLDPRT）及材料库
 │   ├── STEP_加工零件包/             # 全机 44 个纯单件无电机加工 STEP（机身 16 + 轮腿齿轮与全套黑色 POM 轴套 26 + CNC 拼版 2 + 预览图）
 │   └── README.md                   # 装配打开说明、加工清单与整机质量核对
-├── 02_URDF与USD模型/                # 用于 Isaac Lab / MuJoCo 训练的完整 URDF 与闭环 USD 资产
-│   ├── WLR_URDF/                   # robot.urdf / robot.usd / 闭环 USD / configuration/ / meshes/
-│   ├── Robot_CNC_battery135_MOVABLE_corrected_tree_URDF.zip
-│   ├── URDF分组说明.md
-│   └── 统一姿态与闭环联动说明.md
+├── 02_URDF与USD模型/                # 精简版 URDF 与 Isaac Lab 实机训练用最终闭环 USD
+│   ├── URDF/                       # robot.urdf + meshes/（222 个 visual/collision STL）
+│   ├── USD_IsaacLab/               # 仅保留最终 3 文件（基础闭环 USD + 圆柱轮胎层 + 限位训练入口层）
+│   └── README.md                   # URDF/USD 拓扑、闭环切口与分层加载说明
 └── 03_配图与爆炸演示视频/
     ├── 01_整机俯视与等轴测特写.jpg
     ├── 02_整机四视图.jpg

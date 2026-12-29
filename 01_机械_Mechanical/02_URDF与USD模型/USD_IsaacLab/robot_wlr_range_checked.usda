@@ -1,0 +1,53 @@
+#usda 1.0
+(
+    defaultPrim = "Robot_CNC_battery135_MOVABLE"
+    subLayers = [@./robot_wlr_stationary_wheel_colliders.usda@]
+)
+
+# Simulation working limits from the one-degree collision/kinematics audit.
+over "Robot_CNC_battery135_MOVABLE"
+{
+    over "joints"
+    {
+        over "link1_joint"
+        {
+            float physics:lowerLimit = -15
+            float physics:upperLimit = 35
+        }
+        over "link3_joint"
+        {
+            float physics:lowerLimit = -15
+            float physics:upperLimit = 35
+        }
+        over "link2_joint"
+        {
+            float physics:lowerLimit = -25
+            float physics:upperLimit = 20
+        }
+        over "link4_joint"
+        {
+            float physics:lowerLimit = -25
+            float physics:upperLimit = 20
+        }
+        over "link10_joint"
+        {
+            float physics:lowerLimit = -15
+            float physics:upperLimit = 35
+        }
+        over "link12_joint"
+        {
+            float physics:lowerLimit = -15
+            float physics:upperLimit = 35
+        }
+        over "link11_joint"
+        {
+            float physics:lowerLimit = -25
+            float physics:upperLimit = 20
+        }
+        over "link13_joint"
+        {
+            float physics:lowerLimit = -25
+            float physics:upperLimit = 20
+        }
+    }
+}
