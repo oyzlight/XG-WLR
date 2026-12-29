@@ -23,7 +23,8 @@
 │   ├── train_wlr_four_mode_curriculum.py   # 四模式门控课程 PPO 训练主入口
 │   ├── train_jump_stairs_sim2sim_adr.py    # 跳跃 / 上下台阶 Sim2Sim ADR 强化微调脚本
 │   └── export_sim2sim_and_stm32h723.py     # PyTorch Checkpoint → ONNX & STM32H723 纯 C99 一键导出
-├── weights/                            # 黄金 ONNX（Cube.AI 用）、各阶段 .pt 权重与课程配置 JSON
+├── weights/
+│   └── wlr_four_mode_policy_GOLDEN_StageD8.onnx  # 最终实机主网黄金权重（STM32Cube.AI FP32 ONNX，349 KB）
 └── README.md                           # 本说明文档
 ```
 
@@ -53,14 +54,9 @@
 python scripts/validation/train_wlr_four_mode_curriculum.py \
     --stage ground --num_envs 128 --iterations 500 --headless
 
-# 2. 基于已有权重继续微调并评估
-python scripts/validation/train_wlr_four_mode_curriculum.py \
-    --stage all --checkpoint path/to/model_GOLDEN_StageD8.pt \
-    --num_envs 128 --headless
-
-# 3. 一键导出 Sim2Sim (ONNX / TorchScript) 与 STM32H723 纯 C99 部署包
+# 2. 训练完成后一键导出 Sim2Sim (ONNX / TorchScript) 与 STM32H723 纯 C99 部署包
 python scripts/validation/export_sim2sim_and_stm32h723.py \
-    --checkpoint path/to/model_GOLDEN_StageD8.pt \
+    --checkpoint logs/rsl_rl/wlr_four_mode_curriculum/<run>/model_accepted.pt \
     --sim2sim_dir deployment/sim2sim_export \
     --stm32_dir deployment/stm32h723_export
 ```
@@ -72,15 +68,8 @@ python scripts/validation/export_sim2sim_and_stm32h723.py \
 
 ---
 
-## 🏆 黄金权重清单（`weights/`）
+## 🏆 实机部署权重（`weights/`）
 
 | 文件名 | 大小 | 说明与用途 |
 | :--- | :---: | :--- |
-| [`wlr_four_mode_policy_GOLDEN_StageD8.onnx`](weights/wlr_four_mode_policy_GOLDEN_StageD8.onnx) | `349 KB` | **STM32Cube.AI 实机主网 ONNX（FP32, Opset 13, `[1,186]→[1,6]`）**，已去动态算子可直接导入 CubeMX |
-| [`model_GOLDEN_StageD8.pt`](weights/model_GOLDEN_StageD8.pt) | `614 KB` | 对应上面 ONNX 的 PyTorch 黄金基座权重（平地平衡 + 抗扰 + 跌倒恢复） |
-| [`model_c6_v1_strict_sym.pt`](weights/model_c6_v1_strict_sym.pt) | `739 KB` | 严格左右对称约束微调版权重 |
-| [`wlr_4mode_jump_stairs_unified.pt`](weights/wlr_4mode_jump_stairs_unified.pt) | `733 KB` | 四模式跳跃与台阶统一策略权重 |
-| [`stairs_up15_multistep_clean_dagger.pt`](weights/stairs_up15_multistep_clean_dagger.pt) | `734 KB` | 15 cm 上台阶 DAgger 蒸馏专职权重 |
-| [`stairs_down15_1to9_dagger.pt`](weights/stairs_down15_1to9_dagger.pt) | `733 KB` | 15 cm 下台阶 DAgger 蒸馏专职权重 |
-| [`four_mode_curriculum.json`](weights/four_mode_curriculum.json) | `12 KB` | 四模式课程门控阶段记录与参数配置 |
-| [`latest_jump_policy.json`](weights/latest_jump_policy.json) · [`latest_recovery_policy.json`](weights/latest_recovery_policy.json) | `~1 KB` | 跳跃与跌倒恢复策略元信息快照 |
+| [`wlr_four_mode_policy_GOLDEN_StageD8.onnx`](weights/wlr_four_mode_policy_GOLDEN_StageD8.onnx) | `349 KB` | **最终实机主网黄金权重（FP32, Opset 13, 输入 `[1, 186]` → 输出 `[1, 6]`）**，已去除动态算子，直接对应 `WLR_Code.ioc` 中的 STM32Cube.AI 导入模型，也可用于 ONNXRuntime Sim2Sim 仿真验证 |

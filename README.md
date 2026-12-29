@@ -37,7 +37,7 @@
 | **🚀 Isaac Lab USD** | 实机训练用闭环 USD | [训练入口 `robot_wlr_range_checked.usda`](01_机械_Mechanical/02_URDF与USD模型/USD_IsaacLab/robot_wlr_range_checked.usda) · [基础闭环 `.usd`](01_机械_Mechanical/02_URDF与USD模型/USD_IsaacLab/robot_wlr_closed_loop.usd) | ✅ 精简 3 文件 · 含圆柱轮胎与安全限位 |
 | **🎬 配图与演示视频** | 视图、轴套标注与爆炸动画 | [轴套位置标注图](01_机械_Mechanical/03_配图与爆炸演示视频/03_闭链六连杆黑色POM轴套位置标注.jpg) · [全部配图与视频](01_机械_Mechanical/03_配图与爆炸演示视频/) | ✅ 5 张高清图 + 2 组内嵌 GIF / 720p MP4 |
 | **⚡ 硬件与引脚** | 物料清单与 STM32H723 引脚 | [硬件与引脚说明 `README.md`](02_硬件_Hardware/README.md) · [`02_硬件_Hardware/`](02_硬件_Hardware/) | ✅ 17 引脚总表 · 双 CAN 电机 ID · ELRS 通道 |
-| **💻 软件与固件** | STM32 固件、RL 训练与上位机 | [软件总览 `README.md`](03_软件_Software/README.md) · [STM32 固件与 `.hex`](03_软件_Software/01_STM32H723实机固件/README.md) · [RL 环境与权重](03_软件_Software/02_RL训练环境与权重/README.md) · [PC 上位机](03_软件_Software/03_PC上位机调试工具/README.md) | ✅ 源码 + 成品 `.hex` + 黄金 ONNX/PT + 3 GUI |
+| **💻 软件与固件** | STM32 固件、RL 训练与上位机 | [软件总览 `README.md`](03_软件_Software/README.md) · [STM32 固件与 `.hex`](03_软件_Software/01_STM32H723实机固件/README.md) · [RL 环境与权重](03_软件_Software/02_RL训练环境与权重/README.md) · [PC 上位机](03_软件_Software/03_PC上位机调试工具/README.md) | ✅ 源码 + 成品 `.hex` + 黄金 ONNX + 3 GUI |
 
 ---
 
@@ -96,7 +96,7 @@ Wheel_legged_RL/
 │   └── README.md
 └── 03_软件_Software/                         # ✅ 已上传：STM32H723 固件、Isaac Lab RL 训练/导出与 SWD 上位机
     ├── 01_STM32H723实机固件/                 # V8.4 实机控制与 Cube.AI 源码、.ioc、Keil 工程及成品 WLR_Code.hex/.axf
-    ├── 02_RL训练环境与权重/                  # 自研闭链六连杆 Isaac Lab 任务、课程训练/导出脚本与黄金 ONNX/PT 权重
+    ├── 02_RL训练环境与权重/                  # 自研闭链六连杆 Isaac Lab 任务、课程训练/导出脚本与实机黄金 ONNX 权重
     ├── 03_PC上位机调试工具/                  # 零点标定 / 电机诊断 / 实时波形与 CSV 录波 3 款 Python SWD GUI
     └── README.md                             # 软件架构与 5 步实机上手指南
 ```
