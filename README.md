@@ -37,19 +37,23 @@
 
 ### 1. 实机部署演示（STM32H723 · 500 Hz 闭环 + 100 Hz 策略推理）
 
-| 实机下台阶落地稳姿 | 实机倒地一键自起立（RECOVER） |
+| 实机助跑跳上台阶并稳站 | 实机原地爆发跳跃 |
 | :---: | :---: |
+| <img src="docs/media/real_stair_up.gif" width="430" alt="实机跳上台阶"> | <img src="docs/media/real_jump.gif" width="430" alt="实机原地跳跃"> |
+| **实机下台阶落地稳姿** | **实机倒地一键自起立（RECOVER）** |
 | <img src="docs/media/real_stair_drop.gif" width="430" alt="实机下台阶"> | <img src="docs/media/real_recover.gif" width="430" alt="实机倒地起立"> |
 | **实机原地高速自旋平衡** | **实机动态侧身平衡** |
 | <img src="docs/media/real_spin.gif" width="430" alt="实机高速自旋"> | <img src="docs/media/real_roll_balance.gif" width="430" alt="实机动态侧身"> |
 
 ### 2. Isaac Lab 强化学习仿真演示（多模式统一策略）
 
-| 连续跳上 4 级台阶 | 180° 完全倒置自恢复 |
+| 连续跳上 4 级台阶 | 原地垂直爆发跳跃 |
 | :---: | :---: |
-| <img src="docs/media/sim_stair_ascent.gif" width="430" alt="仿真连续上台阶"> | <img src="docs/media/sim_recover_180.gif" width="430" alt="仿真180度倒置自恢复"> |
-| **连续下 9 级楼梯** | **高速飞坡空中稳姿落地** |
-| <img src="docs/media/sim_stair_descent.gif" width="430" alt="仿真连续下楼梯"> | <img src="docs/media/sim_ramp_fly.gif" width="430" alt="仿真高速飞坡"> |
+| <img src="docs/media/sim_stair_ascent.gif" width="430" alt="仿真连续上台阶"> | <img src="docs/media/sim_jump.gif" width="430" alt="仿真原地跳跃"> |
+| **连续下 9 级楼梯** | **180° 完全倒置自恢复** |
+| <img src="docs/media/sim_stair_descent.gif" width="430" alt="仿真连续下楼梯"> | <img src="docs/media/sim_recover_180.gif" width="430" alt="仿真180度倒置自恢复"> |
+| **原地高速旋转** | **高速飞坡空中稳姿落地** |
+| <img src="docs/media/sim_spin.gif" width="430" alt="仿真高速旋转"> | <img src="docs/media/sim_ramp_fly.gif" width="430" alt="仿真高速飞坡"> |
 
 ---
 
