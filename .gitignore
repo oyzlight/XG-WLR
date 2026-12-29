@@ -4,10 +4,26 @@
 *.err
 *.tmp
 
-# Python caches
+# Python caches & GUI logs
 __pycache__/
 *.pyc
 *.pyo
+03_软件_Software/03_PC上位机调试工具/logs/
+
+# Keil MDK-ARM build artifacts (keep release/WLR_Code.hex and release/WLR_Code.axf)
+*.o
+*.d
+*.crf
+*.lst
+*.dep
+*.htm
+*.lnp
+*.map
+*.sct
+*.uvguix.*
+*.uvoptx
+Objects/
+Listings/
 
 # Large precompiled Windows executables (published in GitHub Releases instead)
 *.exe
