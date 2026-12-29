@@ -11,7 +11,7 @@
 
 | 分类 | 直达超链接 |
 | :--- | :--- |
-| **SolidWorks (SW)** | [SW 总目录](01_机械_Mechanical/01_SolidWorks_最终优化版/) · [最终完整总装 `Robot_WLR_Final.SLDASM`](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_WLR_Final.SLDASM) · [全套 46 件纯加工 STEP 包（含图解清单）](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) · [全部零件 `parts/`](01_机械_Mechanical/01_SolidWorks_最终优化版/parts/) |
+| **SolidWorks (SW)** | [SW 总目录](01_机械_Mechanical/01_SolidWorks_最终优化版/) · [最终完整总装 `Robot_WLR_Final.SLDASM`](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_WLR_Final.SLDASM) · [全套 47 件纯加工 STEP 包（含图解清单）](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) · [全部零件 `parts/`](01_机械_Mechanical/01_SolidWorks_最终优化版/parts/) |
 | **URDF 模型** | [`robot.urdf`](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/robot.urdf) · [URDF 完整归档 `.zip`](01_机械_Mechanical/02_URDF与USD模型/Robot_CNC_battery135_MOVABLE_corrected_tree_URDF.zip) · [URDF 分组说明](01_机械_Mechanical/02_URDF与USD模型/URDF分组说明.md) |
 | **USD 模型 (Isaac Lab)** | [双侧闭环 `robot_both_legs_closed.usd`](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/robot_both_legs_closed.usd) · [基础 `robot.usd`](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/robot.usd) · [全部 USD 与 Mesh 目录](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/) · [闭环联动说明](01_机械_Mechanical/02_URDF与USD模型/统一姿态与闭环联动说明.md) |
 | **机械配图与视频** | [结构图片与演示视频目录](01_机械_Mechanical/03_配图与爆炸演示视频/) · [装配与质量说明](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) |
@@ -60,7 +60,7 @@
 ├── 01_SolidWorks_最终优化版/         # 精简收口版 SolidWorks 总装 + 完整 STEP 加工包
 │   ├── Robot_WLR_Final.SLDASM      # 唯一最终完整总装（31 实例 / 27 零件全收口至 parts/）
 │   ├── parts/                      # 全部 SolidWorks 零件（.SLDPRT）及材料库
-│   ├── STEP_加工零件包/             # 全机 46 个纯单件无电机加工 STEP（机身 16 + 轮腿齿轮 28 + CNC 拼版 2 + 预览图）
+│   ├── STEP_加工零件包/             # 全机 47 个纯单件无电机加工 STEP（机身 16 + 轮腿齿轮 29 + CNC 拼版 2 + 预览图）
 │   └── README.md                   # 装配打开说明、加工清单与整机质量核对
 ├── 02_URDF与USD模型/                # 用于 Isaac Lab / MuJoCo 训练的完整 URDF 与闭环 USD 资产
 │   ├── WLR_URDF/                   # robot.urdf / robot.usd / 闭环 USD / configuration/ / meshes/

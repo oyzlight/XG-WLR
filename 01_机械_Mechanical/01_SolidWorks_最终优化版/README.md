@@ -8,19 +8,19 @@
 01_SolidWorks_最终优化版/
 ├── Robot_WLR_Final.SLDASM          # 唯一最终整机总装（31 实例 / 27 零件全部指向 parts/）
 ├── parts/                          # 全部 27 个 SolidWorks 零件（.SLDPRT）及自定义材料库
-├── STEP_加工零件包/                 # 全机 46 个纯单件无电机 STEP 加工包（含实机补充件与 CNC 拼版）
+├── STEP_加工零件包/                 # 全机 47 个纯单件无电机 STEP 加工包（含实机补充件与 CNC 拼版）
 │   ├── 01_机身与外壳_Chassis/       # 16 个机身面板、电池仓/盖、绿色玻纤套、ABS 固定块、双轴衬套与防撞滚轮
-│   ├── 02_轮腿连杆与齿轮_Legs/      # 28 个纯单件齿轮、主齿轮压盘、垫圈、同轴轴套、闭链连杆、轮毂与销轴
+│   ├── 02_轮腿连杆与齿轮_Legs/      # 29 个纯单件齿轮、主齿轮压盘、垫圈、同轴轴套、闭链连杆、轮毂与销轴
 │   ├── 03_CNC拼版参考_Nesting/      # 2 个 5 mm 腿部与 3 mm 铝板整板 CNC 拼版参考
 │   └── previews/                   # 全部加工件高清等轴测预览图
 └── README.md                       # 本说明文件
 ```
 
-> **打开方式**：下载整个 `01_SolidWorks_最终优化版/` 文件夹后，用 SolidWorks（2025 及以上）双击打开 `Robot_WLR_Final.SLDASM` 即可自动加载 `parts/` 下全部零件。直接发加工请使用 `STEP_加工零件包/`（46 个纯单件与拼版 STEP，不含任何电机模型）。
+> **打开方式**：下载整个 `01_SolidWorks_最终优化版/` 文件夹后，用 SolidWorks（2025 及以上）双击打开 `Robot_WLR_Final.SLDASM` 即可自动加载 `parts/` 下全部零件。直接发加工请使用 `STEP_加工零件包/`（47 个纯单件与拼版 STEP，不含任何电机模型）。
 
 ---
 
-## 全套纯加工 STEP 清单（共 46 个文件）
+## 全套纯加工 STEP 清单（共 47 个文件）
 
 ### 1. 机身、外壳与新增结构件（`01_机身与外壳_Chassis/`，16 个）
 
@@ -45,14 +45,15 @@
 
 ---
 
-### 2. 齿轮、同轴传动与轮腿连杆（`02_轮腿连杆与齿轮_Legs/`，28 个纯单件，已剥离全部电机）
+### 2. 齿轮、同轴传动与轮腿连杆（`02_轮腿连杆与齿轮_Legs/`，29 个纯单件，已剥离全部电机）
 
 #### 2.1 齿轮、压盘与同轴传动件
 
 | 零件预览 | STEP 文件 | 零件说明 | 整机数量 |
 | :---: | :--- | :--- | :---: |
-| <img src="STEP_加工零件包/previews/Leg_Gear_Input_A.jpg" width="130"> | [`Gear_Input_A_27T_T12p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Input_A_27T_T12p5.STEP) | **前髋主动齿轮 A**（27 齿，厚 12.5 mm，一体圆柱直连电机） | 2 |
-| <img src="STEP_加工零件包/previews/Leg_RearMotor_DriveGear_T11.jpg" width="130"> | [`RearMotor_DriveGear_27T_T11.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/RearMotor_DriveGear_27T_T11.STEP) | **后髋主动驱动齿 B**（27 齿，厚 11.0 mm，齿轮下方一体圆柱直连电机，无需独立法兰） | 2 |
+| <img src="STEP_加工零件包/previews/Leg_Gear_Input_A.jpg" width="130"> | [`Gear_Input_A_27T_T12p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Input_A_27T_T12p5.STEP) | **内层主动齿轮 A**（27 齿，厚 12.5 mm，一体圆柱直连电机） | 2 |
+| <img src="STEP_加工零件包/previews/Leg_Gear_Input_B_Integral.jpg" width="130"> | [`Gear_Input_B_Integral_27T_L21p4.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Input_B_Integral_27T_L21p4.STEP) | **外层一体加长主动齿轮 B**（27 齿，圆柱凸台一体拉伸至电机输出面，总长 21.4 mm） | 2 |
+| <img src="STEP_加工零件包/previews/Leg_RearMotor_DriveGear_T11.jpg" width="130"> | [`RearMotor_DriveGear_27T_T11.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/RearMotor_DriveGear_27T_T11.STEP) | **实机驱动齿（11 mm 凸台版）**（27 齿，厚 11.0 mm，来自实机配件包） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_Gear_Output_A.jpg" width="130"> | [`Gear_Output_A_Inner_27T_T8.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Output_A_Inner_27T_T8.STEP) | **内侧从动输出齿轮 A**（27 齿，厚 8.0 mm） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_Gear_Output_B.jpg" width="130"> | [`Gear_Output_B_Outer_27T_T12p6.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Output_B_Outer_27T_T12p6.STEP) | **外侧从动输出齿轮 B**（27 齿，厚 12.6 mm） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_MainGear_PressurePlate.jpg" width="130"> | [`MainGear_PressurePlate_OD42_T7p9.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/MainGear_PressurePlate_OD42_T7p9.STEP) | **主齿轮压盘**（OD 42 × 厚 7.9 mm，带 6 孔端面定位） | 2 |
