@@ -1,25 +1,48 @@
-# 串联闭链轮腿机器人（Wheel_legged_RL）
+<div align="center">
 
-自制串联闭链轮腿机器人开源仓库，按 **机械 / 硬件 / 软件** 三个模块逐步整理发布。
+# 🦾 串联闭链轮腿机器人（Wheel_legged_RL）
 
-- **机械构型参考**：合肥工业大学苍穹竞技机器人队（HFUT Skywalker）开源桌面串联式轮腿调试平台（*《RM2026-桌面串联式轮腿调试平台开源》*），在此基础上改造成 **CNC 6061 铝合金机身 + 外置 27:27 齿轮传动双侧闭链六连杆 + FR4/G10 玻璃纤维双轴机内支撑套 + 前板 ABS 快拆压块**；
+**CNC 6061 铝机架 · 外置 27:27 双侧闭链六连杆 · Isaac Lab 强化学习 · STM32H723 实机部署**
+
+<p>
+  <img src="https://img.shields.io/badge/CAD-SolidWorks%202025-0078D4?style=flat-square" alt="SolidWorks 2025">
+  <img src="https://img.shields.io/badge/STEP-44%20Parts-0EA5E9?style=flat-square" alt="44 STEP Parts">
+  <img src="https://img.shields.io/badge/Sim-Isaac%20Lab%20%7C%20URDF%20%26%20USD-16A34A?style=flat-square" alt="Isaac Lab URDF & USD">
+  <img src="https://img.shields.io/badge/MCU-STM32H723%20(DM--MC02)-EA580C?style=flat-square" alt="STM32H723 DM-MC02">
+  <img src="https://img.shields.io/badge/Mass-4.2%20kg%20(6S%202200mAh)-7C3AED?style=flat-square" alt="4.2 kg">
+  <img src="https://img.shields.io/badge/License-MIT-64748B?style=flat-square" alt="MIT License">
+</p>
+
+[🧭 快速索引](#nav) · [🖼️ 整机预览](#preview) · [🎬 爆炸演示](#videos) · [📂 文件树](#tree) · [⚙️ 核心参数](#specs) · [🙏 致谢](#ack)
+
+</div>
+
+---
+
+自制串联闭链轮腿机器人开源仓库，按 **机械 / 硬件 / 软件** 三个模块逐步整理发布：
+
+- **机械构型参考**：合肥工业大学苍穹竞技机器人队（HFUT Skywalker）开源桌面串联式轮腿调试平台（*《RM2026-桌面串联式轮腿调试平台开源》*），在此基础上改造成 **CNC 6061 铝合金机身 + 外置 27:27 齿轮传动双侧闭链六连杆 + FR4/G10 玻璃纤维双轴机内支撑套 + 前板 ABS 快拆压块 + 全套黑色 POM 台阶连杆轴套**；
 - **强化学习部署参考**：复旦大学星云 EGA 战队平衡步兵强化学习训练与部署思路（[yly-true/fudan_rl_wheel_leg](https://github.com/yly-true/fudan_rl_wheel_leg)），基于 Isaac Lab 仿真训练并部署至 **STM32H723（DM-MC02）** 实机运行。
 
 ---
 
-## 快速索引目录
+<a id="nav"></a>
+## 🧭 快速索引目录
 
-| 分类 | 直达超链接 |
-| :--- | :--- |
-| **SolidWorks (SW)** | [SW 总目录](01_机械_Mechanical/01_SolidWorks_最终优化版/) · [最终完整总装 `Robot_WLR_Final.SLDASM`](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_WLR_Final.SLDASM) · [全套 44 件纯加工 STEP 包（含图解清单）](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) · [全部零件 `parts/`](01_机械_Mechanical/01_SolidWorks_最终优化版/parts/) |
-| **URDF 模型** | [`robot.urdf`](01_机械_Mechanical/02_URDF与USD模型/URDF/robot.urdf) · [URDF 与网格目录 `URDF/`](01_机械_Mechanical/02_URDF与USD模型/URDF/) · [URDF/USD 结构与闭环说明](01_机械_Mechanical/02_URDF与USD模型/README.md) |
-| **USD 模型 (Isaac Lab)** | [最终训练入口 `robot_wlr_range_checked.usda`](01_机械_Mechanical/02_URDF与USD模型/USD_IsaacLab/robot_wlr_range_checked.usda) · [自包含闭环 `robot_wlr_closed_loop.usd`](01_机械_Mechanical/02_URDF与USD模型/USD_IsaacLab/robot_wlr_closed_loop.usd) · [USD 目录](01_机械_Mechanical/02_URDF与USD模型/USD_IsaacLab/) |
-| **机械配图与视频** | [结构图片与演示视频目录](01_机械_Mechanical/03_配图与爆炸演示视频/) · [装配与质量说明](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) |
-| **模块与章节跳转** | [整机结构预览](#整机结构预览最终优化版) · [3D 爆炸与安装演示视频](#3-3d-爆炸与安装演示视频内嵌播放) · [仓库目录结构](#仓库目录结构) · [整机核心参数](#整机核心参数与加工配件) · [硬件目录（待上传）](02_硬件_Hardware/) · [软件目录（待上传）](03_软件_Software/) · [致谢与参考](#致谢与参考acknowledgements) |
+| 模块 | 核心资产 | 直达超链接 | 规格 / 状态 |
+| :--- | :--- | :--- | :--- |
+| **🔧 SolidWorks (SW)** | 最终优化版整机总装 | [总装 `Robot_WLR_Final.SLDASM`](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_WLR_Final.SLDASM) · [全部零件 `parts/`](01_机械_Mechanical/01_SolidWorks_最终优化版/parts/) | ✅ 33 实例 / 28 零件 · 48 配合全绿 |
+| **🏭 发加工 STEP 包** | 全机纯单件无电机 STEP | [44 件图解加工清单](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) · [`STEP_加工零件包/`](01_机械_Mechanical/01_SolidWorks_最终优化版/STEP_加工零件包/) | ✅ 机身 16 + 轮腿 26 + 拼版 2 · 含 39 预览图 |
+| **📐 URDF 模型** | 标准树状模型与网格 | [`robot.urdf`](01_机械_Mechanical/02_URDF与USD模型/URDF/robot.urdf) · [`URDF/` 目录](01_机械_Mechanical/02_URDF与USD模型/URDF/) · [闭环说明](01_机械_Mechanical/02_URDF与USD模型/README.md) | ✅ 19 连杆 / 18 树关节 · 222 STL |
+| **🚀 Isaac Lab USD** | 实机训练用闭环 USD | [训练入口 `robot_wlr_range_checked.usda`](01_机械_Mechanical/02_URDF与USD模型/USD_IsaacLab/robot_wlr_range_checked.usda) · [基础闭环 `.usd`](01_机械_Mechanical/02_URDF与USD模型/USD_IsaacLab/robot_wlr_closed_loop.usd) | ✅ 精简 3 文件 · 含圆柱轮胎与安全限位 |
+| **🎬 配图与演示视频** | 视图、轴套标注与爆炸动画 | [轴套位置标注图](01_机械_Mechanical/03_配图与爆炸演示视频/03_闭链六连杆黑色POM轴套位置标注.jpg) · [全部配图与视频](01_机械_Mechanical/03_配图与爆炸演示视频/) | ✅ 5 张高清图 + 2 组内嵌 GIF / 720p MP4 |
+| **⚡ 硬件资料** | 主控、电机手册与屏幕电源 | [`02_硬件_Hardware/`](02_硬件_Hardware/) | 🚧 待整理上传 |
+| **💻 软件固件** | STM32H723 实机部署与权重 | [`03_软件_Software/`](03_软件_Software/) | 🚧 待整理上传 |
 
 ---
 
-## 整机结构预览（最终优化版）
+<a id="preview"></a>
+## 🖼️ 整机结构预览（最终优化版）
 
 ### 1. 机身俯视与前上等轴测特写
 
@@ -29,6 +52,7 @@
 
 ![整机四视图](01_机械_Mechanical/03_配图与爆炸演示视频/02_整机四视图.jpg)
 
+<a id="videos"></a>
 ### 3. 3D 爆炸与安装演示视频（内嵌播放）
 
 #### 全机全局爆炸演示（18 秒）
@@ -45,42 +69,37 @@
 
 ---
 
-## 仓库目录结构
-
-| 目录 | 状态 | 说明 |
-| :--- | :---: | :--- |
-| [`01_机械_Mechanical/`](01_机械_Mechanical/) | ✅ 已上传 | 最终优化版 SolidWorks 完整装配体与发加工 STEP 包、URDF 与 Isaac Lab 闭环 USD 模型、结构配图与 3D 爆炸/安装演示视频 |
-| [`02_硬件_Hardware/`](02_硬件_Hardware/) | 🚧 待上传 | 主控开发板（DM-MC02 STM32H723）、达妙电机手册、前面板屏幕与电源板资料（后续更新） |
-| [`03_软件_Software/`](03_软件_Software/) | 🚧 待上传 | STM32H723 实机强化学习部署固件、PC 上位机调试工具与强化学习权重（后续更新） |
-
-### 机械部分文件索引（`01_机械_Mechanical/`）
+<a id="tree"></a>
+## 📂 仓库目录结构
 
 ```text
-01_机械_Mechanical/
-├── 01_SolidWorks_最终优化版/         # 精简收口版 SolidWorks 总装 + 完整 STEP 加工包
-│   ├── Robot_WLR_Final.SLDASM      # 唯一最终完整总装（33 实例 / 28 零件全收口至 parts/，含后板双合页）
-│   ├── parts/                      # 全部 SolidWorks 零件（.SLDPRT）及材料库
-│   ├── STEP_加工零件包/             # 全机 44 个纯单件无电机加工 STEP（机身 16 + 轮腿齿轮与全套黑色 POM 轴套 26 + CNC 拼版 2 + 预览图）
-│   └── README.md                   # 装配打开说明、加工清单与整机质量核对
-├── 02_URDF与USD模型/                # 精简版 URDF 与 Isaac Lab 实机训练用最终闭环 USD
-│   ├── URDF/                       # robot.urdf + meshes/（222 个 visual/collision STL）
-│   ├── USD_IsaacLab/               # 仅保留最终 3 文件（基础闭环 USD + 圆柱轮胎层 + 限位训练入口层）
-│   └── README.md                   # URDF/USD 拓扑、闭环切口与分层加载说明
-└── 03_配图与爆炸演示视频/
-    ├── 01_整机俯视与等轴测特写.jpg
-    ├── 02_整机四视图.jpg
-    ├── 03_闭链六连杆黑色POM轴套位置标注.jpg
-    ├── 04_整机全局爆炸分镜.jpg
-    ├── 05_侧板与玻纤套5步安装分镜.jpg
-    ├── 整机全局爆炸演示.gif
-    ├── 整机全局爆炸演示.mp4
-    ├── 侧板与玻纤套安装演示.gif
-    └── 侧板与玻纤套安装演示.mp4
+Wheel_legged_RL/
+├── 01_机械_Mechanical/                       # ✅ 已上传：最终优化版机械全套资料
+│   ├── 01_SolidWorks_最终优化版/
+│   │   ├── Robot_WLR_Final.SLDASM            # 唯一最终完整总装（33 实例 / 28 零件全收口至 parts/）
+│   │   ├── parts/                            # 全部 28 个 SolidWorks 零件（.SLDPRT）及材料库
+│   │   ├── STEP_加工零件包/                   # 44 个纯单件无电机 STEP（机身 16 + 轮腿 26 + 拼版 2 + 39 预览图）
+│   │   └── README.md                         # 装配说明、图解加工清单与整机质量核对
+│   ├── 02_URDF与USD模型/
+│   │   ├── URDF/                             # robot.urdf + meshes/（222 个 visual/collision STL）
+│   │   ├── USD_IsaacLab/                     # 最终 3 文件（基础闭环 USD + 圆柱轮胎层 + 限位训练入口层）
+│   │   └── README.md                         # URDF/USD 拓扑、闭环切口与分层加载说明
+│   └── 03_配图与爆炸演示视频/
+│       ├── 01_整机俯视与等轴测特写.jpg
+│       ├── 02_整机四视图.jpg
+│       ├── 03_闭链六连杆黑色POM轴套位置标注.jpg
+│       ├── 04_整机全局爆炸分镜.jpg
+│       ├── 05_侧板与玻纤套5步安装分镜.jpg
+│       ├── 整机全局爆炸演示.gif / .mp4
+│       └── 侧板与玻纤套安装演示.gif / .mp4
+├── 02_硬件_Hardware/                         # 🚧 待上传：DM-MC02 主控、电机手册、屏幕与电源板
+└── 03_软件_Software/                         # 🚧 待上传：STM32H723 强化学习部署固件、上位机与权重
 ```
 
 ---
 
-## 整机核心参数与加工配件
+<a id="specs"></a>
+## ⚙️ 整机核心参数与加工配件
 
 | 项目 | 规格 / 参数 |
 | :--- | :--- |
@@ -91,7 +110,7 @@
 | **供电电池** | **6S 2200 mAh** 航模锂电池，内置中置电池仓（兼容仓体空间 `135 × 43 × 42 mm`） |
 | **核心结构件** | 6061 铝 CNC（上下后侧板与连杆）+ **FR4/G10 玻璃纤维**（双轴机内支撑套）+ 黑色 ABS（前面板与 4×前板压块） |
 | **整机总质量** | 约 **`4.2 kg`**（含 6S 2200 mAh 电池，详见 [装配与加工清单](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md)） |
-| **核心紧固件与五金** | 连杆关节：黑色 POM 台阶轴套 + **304 M4 不锈钢子母铆螺丝对接** + 两边各 1 片 **`304 M4×12×0.8` 垫片**；后板翻盖：**304 不锈钢小 1 寸合页 ×2**（`25×18.5×0.8 mm`，轴径 `Ø4`，孔径 `Ø3`，孔距 `17×11.5 mm`）+ 上板磁铁 `5×3.8×5.2 mm` ×2；G10 支撑套：`M3×12` 90° 沉头 ×6 + `M3×6` 顶丝 ×2；前板压块：`M3×10` 半圆头 + M3 防松螺母 ×4 |
+| **核心紧固件与五金** | 连杆关节：3 款黑色 POM 台阶轴套（单边 2 大 + 4 统一小轴套）+ **304 M4 不锈钢子母铆螺丝对接** + 两边各 1 片 **`304 M4×12×0.8` 垫片**；后板翻盖：**304 不锈钢小 1 寸合页 ×2**（`25×18.5×0.8 mm`，轴径 `Ø4`，孔径 `Ø3`，孔距 `17×11.5 mm`）+ 上板磁铁 `5×3.8×5.2 mm` ×2；G10 支撑套：`M3×12` 90° 沉头 ×6 + `M3×6` 顶丝 ×2；前板压块：`M3×10` 半圆头 + M3 防松螺母 ×4 |
 
 > [!IMPORTANT]
 > **装机与电机接线重要提醒（前髋矮齿 / 后髋高齿）**
@@ -102,7 +121,8 @@
 
 ---
 
-## 致谢与参考（Acknowledgements）
+<a id="ack"></a>
+## 🙏 致谢与参考（Acknowledgements）
 
 1. **合肥工业大学 · 苍穹竞技机器人队（HFUT Skywalker）**：*《【RM2026-桌面串联式轮腿调试平台开源】合肥工业大学-苍穹战队》*（机械结构构型参考）
 2. **复旦大学 · 星云 EGA 战队**：*《【RM2026 复旦大学星云EGA战队】平衡步兵强化学习控制训练/部署开源》*（[yly-true/fudan_rl_wheel_leg](https://github.com/yly-true/fudan_rl_wheel_leg)，强化学习部署思路参考）
@@ -110,6 +130,6 @@
 
 ---
 
-## 开源协议
+## 📄 开源协议
 
 本项目基于 [MIT License](LICENSE) 开源。

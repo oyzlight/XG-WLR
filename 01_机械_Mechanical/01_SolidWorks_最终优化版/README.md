@@ -1,3 +1,5 @@
+> [← 返回仓库主页](../../README.md) · [总装 `Robot_WLR_Final.SLDASM`](Robot_WLR_Final.SLDASM) · [URDF 与 Isaac Lab USD](../02_URDF与USD模型/README.md) · [配图与爆炸视频](../03_配图与爆炸演示视频/)
+
 # SolidWorks 最终优化版装配体与全套纯加工 STEP 包
 
 本目录已通过 SolidWorks 路径收口整理，根目录仅保留 4 项核心内容；所有 `.STEP` 加工文件均已**彻底剥离电机等外购标准件并拆分为纯单件实体**，可直接发送 CNC / 车削 / 3D 打印加工厂。
