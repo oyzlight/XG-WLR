@@ -11,7 +11,7 @@
 
 | 分类 | 直达超链接 |
 | :--- | :--- |
-| **SolidWorks (SW)** | [SW 总目录](01_机械_Mechanical/01_SolidWorks_最终优化版/) · [最终完整总装 `Robot_WLR_Final.SLDASM`](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_WLR_Final.SLDASM) · [全套 47 件纯加工 STEP 包（含图解清单）](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) · [全部零件 `parts/`](01_机械_Mechanical/01_SolidWorks_最终优化版/parts/) |
+| **SolidWorks (SW)** | [SW 总目录](01_机械_Mechanical/01_SolidWorks_最终优化版/) · [最终完整总装 `Robot_WLR_Final.SLDASM`](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_WLR_Final.SLDASM) · [全套 49 件纯加工 STEP 包（含图解清单）](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) · [全部零件 `parts/`](01_机械_Mechanical/01_SolidWorks_最终优化版/parts/) |
 | **URDF 模型** | [`robot.urdf`](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/robot.urdf) · [URDF 完整归档 `.zip`](01_机械_Mechanical/02_URDF与USD模型/Robot_CNC_battery135_MOVABLE_corrected_tree_URDF.zip) · [URDF 分组说明](01_机械_Mechanical/02_URDF与USD模型/URDF分组说明.md) |
 | **USD 模型 (Isaac Lab)** | [双侧闭环 `robot_both_legs_closed.usd`](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/robot_both_legs_closed.usd) · [基础 `robot.usd`](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/robot.usd) · [全部 USD 与 Mesh 目录](01_机械_Mechanical/02_URDF与USD模型/WLR_URDF/) · [闭环联动说明](01_机械_Mechanical/02_URDF与USD模型/统一姿态与闭环联动说明.md) |
 | **机械配图与视频** | [结构图片与演示视频目录](01_机械_Mechanical/03_配图与爆炸演示视频/) · [装配与质量说明](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) |
@@ -60,7 +60,7 @@
 ├── 01_SolidWorks_最终优化版/         # 精简收口版 SolidWorks 总装 + 完整 STEP 加工包
 │   ├── Robot_WLR_Final.SLDASM      # 唯一最终完整总装（31 实例 / 27 零件全收口至 parts/）
 │   ├── parts/                      # 全部 SolidWorks 零件（.SLDPRT）及材料库
-│   ├── STEP_加工零件包/             # 全机 47 个纯单件无电机加工 STEP（机身 16 + 轮腿齿轮 29 + CNC 拼版 2 + 预览图）
+│   ├── STEP_加工零件包/             # 全机 49 个纯单件无电机加工 STEP（机身 16 + 轮腿齿轮与黑色连杆轴套 31 + CNC 拼版 2 + 预览图）
 │   └── README.md                   # 装配打开说明、加工清单与整机质量核对
 ├── 02_URDF与USD模型/                # 用于 Isaac Lab / MuJoCo 训练的完整 URDF 与闭环 USD 资产
 │   ├── WLR_URDF/                   # robot.urdf / robot.usd / 闭环 USD / configuration/ / meshes/
@@ -91,7 +91,7 @@
 | **供电电池** | **6S 2200 mAh** 航模锂电池，内置中置电池仓（兼容仓体空间 `135 × 43 × 42 mm`） |
 | **核心结构件** | 6061 铝 CNC（上下后侧板与连杆）+ **FR4/G10 玻璃纤维**（双轴机内支撑套）+ 黑色 ABS（前面板与 4×前板压块） |
 | **整机总质量** | 约 **`4.2 kg`**（含 6S 2200 mAh 电池，详见 [装配与加工清单](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md)） |
-| **新增件配用螺丝** | 双轴 G10 支撑套：`M3×12` 90° 沉头内六角 ×6 + `M3×6` 机米顶丝 ×2；前板 ABS 压块：`M3×10` 半圆头内六角 + M3 防松螺母 ×4 |
+| **核心紧固件** | 连杆关节：黑色 POM 台阶轴套 + **304 M4 不锈钢子母铆螺丝对接** + 两边各 1 片 **`304 M4×12×0.8` 垫片**；G10 支撑套：`M3×12` 90° 沉头 ×6 + `M3×6` 顶丝 ×2；前板压块：`M3×10` 半圆头 + M3 防松螺母 ×4 |
 
 > [!IMPORTANT]
 > **装机与电机接线重要提醒（前髋矮齿 / 后髋高齿）**

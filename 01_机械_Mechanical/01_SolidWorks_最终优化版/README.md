@@ -8,19 +8,19 @@
 01_SolidWorks_最终优化版/
 ├── Robot_WLR_Final.SLDASM          # 唯一最终整机总装（31 实例 / 27 零件全部指向 parts/）
 ├── parts/                          # 全部 27 个 SolidWorks 零件（.SLDPRT）及自定义材料库
-├── STEP_加工零件包/                 # 全机 47 个纯单件无电机 STEP 加工包（含实机补充件与 CNC 拼版）
+├── STEP_加工零件包/                 # 全机 49 个纯单件无电机 STEP 加工包（含实机黑色连杆轴套与 CNC 拼版）
 │   ├── 01_机身与外壳_Chassis/       # 16 个机身面板、电池仓/盖、绿色玻纤套、ABS 固定块、双轴衬套与防撞滚轮
-│   ├── 02_轮腿连杆与齿轮_Legs/      # 29 个纯单件齿轮、主齿轮压盘、垫圈、同轴轴套、闭链连杆、轮毂与销轴
+│   ├── 02_轮腿连杆与齿轮_Legs/      # 31 个纯单件齿轮、主齿轮压盘、垫圈、同轴轴套、闭链连杆、轮毂与黑色连杆轴套
 │   ├── 03_CNC拼版参考_Nesting/      # 2 个 5 mm 腿部与 3 mm 铝板整板 CNC 拼版参考
 │   └── previews/                   # 全部加工件高清等轴测预览图
 └── README.md                       # 本说明文件
 ```
 
-> **打开方式**：下载整个 `01_SolidWorks_最终优化版/` 文件夹后，用 SolidWorks（2025 及以上）双击打开 `Robot_WLR_Final.SLDASM` 即可自动加载 `parts/` 下全部零件。直接发加工请使用 `STEP_加工零件包/`（47 个纯单件与拼版 STEP，不含任何电机模型）。
+> **打开方式**：下载整个 `01_SolidWorks_最终优化版/` 文件夹后，用 SolidWorks（2025 及以上）双击打开 `Robot_WLR_Final.SLDASM` 即可自动加载 `parts/` 下全部零件。直接发加工请使用 `STEP_加工零件包/`（49 个纯单件与拼版 STEP，不含任何电机模型）。
 
 ---
 
-## 全套纯加工 STEP 清单（共 47 个文件）
+## 全套纯加工 STEP 清单（共 49 个文件）
 
 ### 1. 机身、外壳与新增结构件（`01_机身与外壳_Chassis/`，16 个）
 
@@ -45,7 +45,7 @@
 
 ---
 
-### 2. 齿轮、同轴传动与轮腿连杆（`02_轮腿连杆与齿轮_Legs/`，29 个纯单件，已剥离全部电机）
+### 2. 齿轮、同轴传动与轮腿连杆（`02_轮腿连杆与齿轮_Legs/`，31 个纯单件，已剥离全部电机）
 
 #### 2.1 齿轮、压盘与同轴传动件
 
@@ -76,11 +76,15 @@
 | <img src="STEP_加工零件包/previews/Leg_Rod_C_29.jpg" width="130"> | [`Connecting_Rod_C_29.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Connecting_Rod_C_29.STEP) | **闭链短连杆 C**（厚 3.0 mm） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_Wheel_Tire.jpg" width="130"> | [`Wheel_Tire_OD80_W30.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Wheel_Tire_OD80_W30.STEP) | **聚氨酯轮胎 / 外轮圈**（OD 80 × 宽 30 mm） | 2 |
 
-#### 2.3 关节衬套、垫片与台阶销轴
+#### 2.3 关节黑色 POM 连杆轴套、垫片与台阶销轴
+
+> **连杆铰接紧固方式**：连杆之间的**黑色 POM 轴套**（下表前 3 项，实机 CNC 加工）穿入连杆 `Ø8.0 / Ø12.0` 关节孔，中心通孔使用 **304 不锈钢 M4 子母铆螺丝（对锁螺丝）对接锁紧**，**轴套两侧各垫 1 片 `304 M4×12×0.8` 不锈钢平垫片**，保证连杆顺滑转动且无轴向旷量。
 
 | 零件预览 | STEP 文件 | 零件说明 | 整机数量 |
 | :---: | :--- | :--- | :---: |
-| <img src="STEP_加工零件包/previews/Leg_Joint_Lining.jpg" width="130"> | [`Joint_Lining_D10_L15p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Joint_Lining_D10_L15p5.STEP) | **关节长衬套**（OD 10 × 长 15.5 mm） | 2 |
+| <img src="STEP_加工零件包/previews/Leg_Bushing_POM_Step7p99.jpg" width="130"> | [`Bushing_POM_Step7p99_OD12_ID4_L12.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Bushing_POM_Step7p99_OD12_ID4_L12.STEP) | **连杆黑色 POM 台阶轴套（小）**：小轴颈 `OD 7.99×5.10 mm`（配连杆 Ø8 孔）+ 大台肩 `OD 12.0×6.90 mm`，中心通孔 `ID 4.0 mm`（总长 12.0 mm，穿 M4 子母铆螺丝） | 按关节数（约 6~8） |
+| <img src="STEP_加工零件包/previews/Leg_Bushing_POM_Step11p98.jpg" width="130"> | [`Bushing_POM_Step11p98_OD24_ID4_L12.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Bushing_POM_Step11p98_OD24_ID4_L12.STEP) | **连杆黑色 POM 台阶轴套（大）**：小轴颈 `OD 11.98×5.10 mm`（配连杆 Ø12 孔）+ 大台肩 `OD 24.0×6.90 mm`，中心通孔 `ID 4.0 mm`（总长 12.0 mm，穿 M4 子母铆螺丝） | 按关节数（约 2~4） |
+| <img src="STEP_加工零件包/previews/Leg_Joint_Lining.jpg" width="130"> | [`Joint_Lining_D10_L15p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Joint_Lining_D10_L15p5.STEP) | **关节黑色 POM 长衬套**（OD 10 × ID 4.1 × 长 15.5 mm，穿 M4 子母铆螺丝） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_Rod_Shim.jpg" width="130"> | [`Connecting_Rod_Shim_D10_L11p6.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Connecting_Rod_Shim_D10_L11p6.STEP) | **连杆隔离台阶衬套**（OD 10 × 长 11.6 mm） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_Joint_Compress.jpg" width="130"> | [`Joint_Compress_Washer_D12_T2.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Joint_Compress_Washer_D12_T2.STEP) | **关节压紧垫片**（OD 12 × 厚 2.0 mm） | 4 |
 | <img src="STEP_加工零件包/previews/Leg_Joint_StepPin.jpg" width="130"> | [`Joint_StepPin_D11_L9p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Joint_StepPin_D11_L9p5.STEP) | **关节台阶销轴**（OD 11 × 长 9.5 mm） | 4 |
@@ -103,7 +107,8 @@
 ## 整机质量与新增紧固件清单
 
 - **整机实测总质量**：约 **`4.2 kg`**（含 **6S 2200 mAh** 电池、4×DM-J4310 髋电机、2×DM-H6215 轮毂电机与全套铝件/连杆）。
-- **新增件标准紧固件**：
-  - 绿色 G10 双轴支撑套（左右共 2 套）：`M3×12` 90° 沉头内六角螺丝 × 6 + `M3×6` 机米顶丝 × 2
-  - 黑色 ABS 前板固定块（上下共 4 个）：`M3×10` 半圆头内六角螺丝 × 4 + `M3` 防松螺母 × 4
-  - 上板后缘双磁铁槽：`5×3.8×5.2 mm` 强磁铁 × 2（AB 胶粘接固定）
+- **核心标准紧固件清单**：
+  - **闭链连杆铰接关节**：黑色 POM 台阶轴套（内 Ø4.0 / 外 Ø7.99 与 Ø11.98）+ **304 不锈钢 M4 子母铆螺丝对接** + **每处两边各 1 片 `304 M4×12×0.8` 不锈钢平垫片**
+  - **绿色 G10 双轴支撑套（左右共 2 套）**：`M3×12` 90° 沉头内六角螺丝 × 6 + `M3×6` 机米顶丝 × 2
+  - **黑色 ABS 前板固定块（上下共 4 个）**：`M3×10` 半圆头内六角螺丝 × 4 + `M3` 防松螺母 × 4
+  - **上板后缘双磁铁槽**：`5×3.8×5.2 mm` 强磁铁 × 2（AB 胶粘接固定）
