@@ -96,7 +96,7 @@
 > [!IMPORTANT]
 > **装机与电机接线重要提醒（前髋矮齿 / 后髋高齿）**
 > - **实机配置（按前进正方向）**：**前髋（`HIP_1` / `Input_A`）为矮齿轮**（内层 `12.5 mm` 主动齿 `Gear_Input_A_27T_T12p5.STEP`，驱动内侧从动轮 → 空心轴套 → 外端短曲柄）；**后髋（`HIP_2` / `Input_B`）为高齿轮**（外层 `21.4 mm` 光滑圆柱加长主动齿 `Gear_Input_B_Integral_27T_L21p4.STEP`，驱动外侧从动轮 → 大腿主连杆）。
-> - **CAD 对照注意**：SolidWorks 总装 `Robot_WLR_Final.SLDASM` 中前后面板方向与实机前后方向互为镜像（CAD 中 `Input_A` 矮齿位于 `-X` 侧、`Input_B` 高齿位于 `+X` 侧），装机及代码配置电机 CAN ID / 零点偏置时，**请务必以「前髋矮齿 = `HIP_1`、后髋高齿 = `HIP_2`」为准**，切勿接反。
+> - **CAD 对照与代码兼容提示**：SolidWorks 总装 `Robot_WLR_Final.SLDASM` 中前后面板方向与实机互为镜像（CAD 中 `Input_A` 矮齿在 `-X` 侧、`Input_B` 高齿在 `+X` 侧）。如果复刻时直接按 CAD 装成了**「前高后矮」**也完全没关系，**不用拆机重装，只需在固件代码中对应调整电机映射与正方向（`motor_direction.c` / `policy_observation.c` 及 IMU 前向轴）即可正常部署**。
 
 > 配套 MuJoCo LQR/VMC 控制仿真仓库：[oyzlight/mujoco-lqr-vmc-wheel-legged-robot](https://github.com/oyzlight/mujoco-lqr-vmc-wheel-legged-robot)
 
