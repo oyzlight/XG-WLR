@@ -114,10 +114,14 @@ flowchart LR
 | Item | Specification |
 | :--- | :--- |
 | **Leg Topology** | Bilateral closed-chain 6-bar linkage with external 27:27 coaxial 1:1 gear drive (no knee actuator) |
-| **Hip Actuators (×4)** | **Damiao DM-J4310-2EC V1.1** (24 V, 10:1 gearbox, `3 Nm` rated / `7 Nm` peak, `200 rpm` no-load, MIT mode) |
+| **Hip Actuators (×4)** | **Damiao DM-J4310-2EC V1.1** (used on prototype: `3.0 Nm` rated / `7.0 Nm` peak) — **V1.2 recommended for new builds** (same price & footprint, `3.5 Nm` rated / `12.5 Nm` peak, same `200 rpm` no-load @ 24 V; see [Hardware Guide](02_硬件_Hardware/README.md#bom)) |
 | **Wheel Actuators (×2)** | **Damiao DM-H6215** (24 V, 1:1 direct drive, `1 Nm` rated / `2 Nm` peak, `320 rpm` no-load, MIT damping mode) + `Ø80×30 mm` PU tires |
 | **Controller & Sensors** | **Damiao DM-MC02 (STM32H723VGT6 @ 480 MHz)**, onboard BMI088 IMU (SPI2), Dual 1 Mbps FDCAN, ELRS CRSF (USART1 420k DMA) |
 | **Power & Total Mass** | **6S 2200 mAh LiPo** (battery bay `135 × 43 × 42 mm`), total ready-to-run mass **`~4.2 kg`** |
+
+> [!TIP]
+> **Recommended Hip Motor Upgrade (DM-J4310-2EC V1.2) & Theoretical Jump Height**
+> Our prototype uses **DM-J4310-2EC V1.1** (`7.0 Nm` peak, `200 rpm` no-load @ 24 V, ~`15–18 cm` measured wheel clearance). Since **V1.2** costs the same with drop-in `57 × 46 mm` mounting and upgrades peak torque to **`12.5 Nm` (+78.6%)** (`3.5 Nm` rated, ~`4.3 kg` total mass), we strongly recommend **V1.2** for new builds. Under the same 24 V / `200 rpm` speed ceiling, V1.2 accelerates harder through the ~`11–12 cm` push stroke (reaching ~`170–185 rpm` at liftoff vs. `135–150 rpm` on V1.1), yielding an estimated **`~22–28 cm` theoretical wheel clearance** (+35–50% over V1.1, sufficient margin for `20–25 cm` single-step climbs once the jump policy is re-tuned for V1.2 torque limits).
 
 > Companion MuJoCo LQR/VMC control repository: [oyzlight/mujoco-lqr-vmc-wheel-legged-robot](https://github.com/oyzlight/mujoco-lqr-vmc-wheel-legged-robot)
 
