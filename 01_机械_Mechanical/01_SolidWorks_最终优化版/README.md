@@ -28,11 +28,11 @@
 
 | 零件预览 | 文件名 | 零件说明 | 推荐材质 / 工艺 | 整机数量 |
 | :---: | :--- | :--- | :--- | :---: |
-| <img src="STEP_加工零件包/previews/Upper_Panel_Al6061_v2.jpg" width="130"> | [`Upper_Panel_Al6061_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Upper_Panel_Al6061_v2.STEP) | **上板（纯平 3.0 mm）**：含中部 T 型槽、统一 Ø3.40 M3 孔、后缘双 5.2×3.8 mm 磁铁贯通槽 | 6061 铝合金 CNC | 1 |
+| <img src="STEP_加工零件包/previews/Upper_Panel_Al6061_v2.jpg" width="130"> | [`Upper_Panel_Al6061_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Upper_Panel_Al6061_v2.STEP) | **上板（纯平 3.0 mm）**：含中部 T 型槽、统一 Ø3.40 M3 孔、后缘双 `5.2×3.8 mm` 磁铁贯通槽（配 `5×3.8×5.2 mm` / `5×3.5×5 mm` 方块强磁，**AB 胶固定**） | 6061 铝合金 CNC | 1 |
 | <img src="STEP_加工零件包/previews/Lower_Panel_Al6061_v2.jpg" width="130"> | [`Lower_Panel_Al6061_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Lower_Panel_Al6061_v2.STEP) | **下板（3.0 mm）**：含统一 Ø3.40 M3 固定块安装孔 | 6061 铝合金 CNC | 1 |
 | <img src="STEP_加工零件包/previews/Plate_side_left_v2.jpg" width="130"> | [`Plate_side_left_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Plate_side_left_v2.STEP) | **左侧板**：含 PCD Ø20 上 3×M3 90° 沉头孔 | 6061 铝合金 CNC | 1 |
 | <img src="STEP_加工零件包/previews/Plate_side_right_v2.jpg" width="130"> | [`Plate_side_right_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Plate_side_right_v2.STEP) | **右侧板**：含 PCD Ø20 上 3×M3 90° 沉头孔 | 6061 铝合金 CNC | 1 |
-| <img src="STEP_加工零件包/previews/Rear_Panel_Al6061.jpg" width="130"> | [`Rear_Panel_Al6061.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Rear_Panel_Al6061.STEP) | **后板（2.5 mm）**：含底部合页孔、散热槽与顶部双磁铁贯通镂空槽（中心距 `122.2 mm` / `±61.1 mm` 与上板对齐，槽宽 `3.8 mm`、从顶边向下 `9 mm`、全厚 `2.5 mm` 贯通镂空） | 6061 铝合金 CNC | 1 |
+| <img src="STEP_加工零件包/previews/Rear_Panel_Al6061.jpg" width="130"> | [`Rear_Panel_Al6061.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Rear_Panel_Al6061.STEP) | **后板（2.5 mm）**：含底部合页孔、散热槽与顶部双磁铁贯通镂空槽（中心距 `122.2 mm` / `±61.1 mm` 与上板对齐，槽宽 `3.8 mm`、从顶边向下 `9 mm`、全厚 `2.5 mm` 贯通镂空；与上板磁铁配对吸合，**AB 胶固定**） | 6061 铝合金 CNC | 1 |
 | <img src="STEP_加工零件包/previews/Front_Panel_ABS_Black.jpg" width="130"> | [`Front_Panel_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Front_Panel_ABS_Black.STEP) | **前面板（屏幕面）** | 黑色 ABS（CNC / 打印） | 1 |
 | <img src="STEP_加工零件包/previews/Battery_Box_ABS_Black.jpg" width="130"> | [`Battery_Box_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Battery_Box_ABS_Black.STEP) | **内置电池仓**（实机配用 6S 2200 mAh 电池，内部兼容空间 `135×43×42 mm`） | 黑色 ABS | 1 |
 | <img src="STEP_加工零件包/previews/Battery_Lid_ABS_Black.jpg" width="130"> | [`Battery_Lid_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Battery_Lid_ABS_Black.STEP) | **电池仓盖** | 黑色 ABS | 1 |
@@ -107,7 +107,7 @@
 
 - **整机实测总质量**：约 **`4.2 kg`**（含 **6S 2200 mAh** 电池、4×DM-J4310 髋电机、2×DM-H6215 轮毂电机与全套铝件/连杆）。
 - **核心标准紧固件与外购五金清单**：
-  - **后板磁吸快开合页（活页）**：**304 不锈钢小 1 寸合页 × 2**（展开 `25 × 18.5 mm` / 厚度 `0.8 mm` / 轴径 `Ø4 mm` / 孔径 `Ø3.0 mm` / 孔距 `17 × 11.5 mm`，配 M3 螺丝螺母连接后板与底板）+ 上板后缘磁铁 `5×3.8×5.2 mm` × 2（AB 胶固定）
+  - **后板磁吸快开合页（活页）与磁铁**：**304 不锈钢小 1 寸合页 × 2**（展开 `25 × 18.5 mm` / 厚度 `0.8 mm` / 轴径 `Ø4 mm` / 孔径 `Ø3.0 mm` / 孔距 `17 × 11.5 mm`，配 M3 螺丝螺母连接后板与底板）+ 钕铁硼方块强磁 **`5×3.8×5.2 mm` × 4**（2 对，上板后缘 2 颗 + 后板顶部贯通槽 2 颗；市售常见替代规格 `5×3.5×5 mm` 或 `5×3×5 mm`，粘接前确认 N/S 极相吸配对，全部使用 **AB 胶固定**）
   - **闭链连杆铰接关节**：3 款黑色 POM 轴套（中心孔 `Ø3.91`，每边 2 大 + 4 统一小轴套，整机 12 处）+ **304 不锈钢 M4 子母铆螺丝对接** + **每处两边各 1 片 `304 M4×12×0.8` 不锈钢平垫片**（主膝与摇杆大孔加配 `0.9 mm` `OD 27 / OD 24` 大垫圈）
   - **绿色 G10 双轴支撑套（左右共 2 套）**：`M3×12` 90° 沉头内六角螺丝 × 6 + `M3×6` 机米顶丝 × 2
   - **黑色 ABS 前板固定块（上下共 4 个）**：`M3×10` 半圆头内六角螺丝 × 4 + `M3` 防松螺母 × 4
