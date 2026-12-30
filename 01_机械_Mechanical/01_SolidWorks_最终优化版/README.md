@@ -36,12 +36,12 @@
 | <img src="STEP_加工零件包/previews/Front_Panel_ABS_Black.jpg" width="130"> | [`Front_Panel_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Front_Panel_ABS_Black.STEP) | **前面板（屏幕面）** | 黑色 ABS（CNC / 打印） | 1 |
 | <img src="STEP_加工零件包/previews/Battery_Box_ABS_Black.jpg" width="130"> | [`Battery_Box_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Battery_Box_ABS_Black.STEP) | **内置电池仓**（实机配用 6S 2200 mAh 电池，内部兼容空间 `135×43×42 mm`） | 黑色 ABS | 1 |
 | <img src="STEP_加工零件包/previews/Battery_Lid_ABS_Black.jpg" width="130"> | [`Battery_Lid_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Battery_Lid_ABS_Black.STEP) | **电池仓盖** | 黑色 ABS | 1 |
-| <img src="STEP_加工零件包/previews/Center48_Inner_Support_G10_v2.jpg" width="130"> | [`Center48_Inner_Support_G10_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Center48_Inner_Support_G10_v2.STEP) | **双轴机内支撑套（绿色）**：OD 28 / ID 11.85 / L 20 mm，3×M3 端面攻丝底孔 + 底部 M3 顶丝孔 | FR4 / G10 玻璃纤维 CNC | 2 |
+| <img src="STEP_加工零件包/previews/Center48_Inner_Support_G10_v2.jpg" width="130"> | [`Center48_Inner_Support_G10_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Center48_Inner_Support_G10_v2.STEP) | **双轴机内支撑套（绿色）**：OD 28 / ID 11.85 / L 20 mm，3×M3 端面攻丝底孔 + 底部 M3 顶丝孔（**装机时与双轴固定铝管配合面同步用 AB 胶固定防松**） | FR4 / G10 玻璃纤维 CNC | 2 |
 | <img src="STEP_加工零件包/previews/Screen_Clamp_Block_ABS_v2.jpg" width="130"> | [`Screen_Clamp_Block_ABS_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Screen_Clamp_Block_ABS_v2.STEP) | **前板固定块（单件）**：33×10×9.6 mm，3.4 mm 腰槽 + 沉头避让 | 黑色 ABS | 4 |
 | <img src="STEP_加工零件包/previews/Screen_Clamp_Block_ABS_v2_4pcs.jpg" width="130"> | [`Screen_Clamp_Block_ABS_v2_4pcs.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Screen_Clamp_Block_ABS_v2_4pcs.STEP) | **前板固定块（4 件拼版）** | 黑色 ABS | 1 组 |
 | <img src="STEP_加工零件包/previews/Center48_Rear_Spacer.jpg" width="130"> | [`Center48_Rear_Spacer_OD36_ID11p82_T4.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Center48_Rear_Spacer_OD36_ID11p82_T4.STEP) | **双轴外侧大垫片**（OD 36 / ID 11.82 / 厚 4 mm） | 6061 铝 / POM CNC | 2 |
 | <img src="STEP_加工零件包/previews/Center48_Split_Clamp.jpg" width="130"> | [`Center48_Split_Clamp_D28_ID11p9_W7.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Center48_Split_Clamp_D28_ID11p9_W7.STEP) | **双轴外侧开口夹紧环**（OD 28 / ID 11.9 / 宽 7 mm） | 6061 铝 CNC | 2 |
-| <img src="STEP_加工零件包/previews/Center48_Aluminum_Tube.jpg" width="130"> | [`Center48_Aluminum_Tube_OD11p8_ID8_L48.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Center48_Aluminum_Tube_OD11p8_ID8_L48.STEP) | **双轴固定铝管**（OD 11.8 / ID 8 / 长 48 mm） | 6061 铝管车削 | 2 |
+| <img src="STEP_加工零件包/previews/Center48_Aluminum_Tube.jpg" width="130"> | [`Center48_Aluminum_Tube_OD11p8_ID8_L48.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Center48_Aluminum_Tube_OD11p8_ID8_L48.STEP) | **双轴固定铝管**（OD 11.8 / ID 8 / 长 48 mm；**穿入绿色 G10 支撑套后配合顶丝与 AB 胶固定防松**） | 6061 铝管车削 | 2 |
 | <img src="STEP_加工零件包/previews/Chassis_Fastening_Block.jpg" width="130"> | [`Chassis_Fastening_Block_6x6x40.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Chassis_Fastening_Block_6x6x40.STEP) | **机身连接角码方条**（6×6×40 mm） | 6061 铝 CNC（或标准件） | 8 |
 | <img src="STEP_加工零件包/previews/Bumper_Roller_OD22_T5.jpg" width="130"> | [`Bumper_Roller_OD22_T5.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Bumper_Roller_OD22_T5.STEP) | **机身防撞滚轮**（OD 22 × 厚 5.0 mm，装于侧板前后下角 4 处，用于上下台阶防磕碰导轮） | POM / 白色尼龙 CNC | 4 |
 
@@ -109,5 +109,5 @@
 - **核心标准紧固件与外购五金清单**：
   - **后板磁吸快开合页（活页）与磁铁**：**304 不锈钢小 1 寸合页 × 2**（展开 `25 × 18.5 mm` / 厚度 `0.8 mm` / 轴径 `Ø4 mm` / 孔径 `Ø3.0 mm` / 孔距 `17 × 11.5 mm`，配 M3 螺丝螺母连接后板与底板）+ 钕铁硼方块强磁 **`5×5×3 mm` × 4**（2 对，上板后缘 2 颗 + 后板顶部贯通槽 2 颗，粘接前确认 N/S 极相吸配对，全部使用 **AB 胶固定**）
   - **闭链连杆铰接关节**：3 款黑色 POM 轴套（中心孔 `Ø3.91`，每边 2 大 + 4 统一小轴套，整机 12 处）+ **304 不锈钢 M4 子母铆螺丝对接** + **每处两边各 1 片 `304 M4×12×0.8` 不锈钢平垫片**（主膝与摇杆大孔加配 `0.9 mm` `OD 27 / OD 24` 大垫圈）
-  - **绿色 G10 双轴支撑套（左右共 2 套）**：`M3×12` 90° 沉头内六角螺丝 × 6 + `M3×6` 机米顶丝 × 2
+  - **绿色 G10 双轴支撑套与双轴固定铝管（左右共 2 套）**：`M3×12` 90° 沉头内六角螺丝 × 6 + `M3×6` 机米顶丝 × 2，**且绿色 G10 支撑套与 `Ø11.8×48 mm` 双轴固定铝管配合处需使用 AB 胶粘接固定**（防止跳跃/上下台阶冲击下松动移位）
   - **黑色 ABS 前板固定块（上下共 4 个）**：`M3×10` 半圆头内六角螺丝 × 4 + `M3` 防松螺母 × 4
