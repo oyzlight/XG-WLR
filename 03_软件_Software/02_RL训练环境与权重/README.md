@@ -24,6 +24,7 @@
 │   ├── train_jump_stairs_sim2sim_adr.py    # 跳跃 / 上下台阶 Sim2Sim ADR 强化微调脚本
 │   └── export_sim2sim_and_stm32h723.py     # PyTorch Checkpoint → ONNX & STM32H723 纯 C99 一键导出
 ├── weights/
+│   ├── wlr_four_mode_policy_GOLDEN_StageD8.pt    # 最终实机主网 PyTorch 训练权重（rsl_rl Checkpoint，614 KB，可直接续训/仿真回放）
 │   └── wlr_four_mode_policy_GOLDEN_StageD8.onnx  # 最终实机主网黄金权重（STM32Cube.AI FP32 ONNX，349 KB）
 └── README.md                           # 本说明文档
 ```
@@ -72,4 +73,5 @@ python scripts/validation/export_sim2sim_and_stm32h723.py \
 
 | 文件名 | 大小 | 说明与用途 |
 | :--- | :---: | :--- |
+| [`wlr_four_mode_policy_GOLDEN_StageD8.pt`](weights/wlr_four_mode_policy_GOLDEN_StageD8.pt) | `614 KB` | **最终实机主网 PyTorch 原始权重（`rsl_rl` Checkpoint）**，与下方 ONNX 及实机固件 `fourmoder_data_params.c` 一一对应，可直接用于 Isaac Lab 仿真回放、断点续训或按 V1.2 电机参数微调 |
 | [`wlr_four_mode_policy_GOLDEN_StageD8.onnx`](weights/wlr_four_mode_policy_GOLDEN_StageD8.onnx) | `349 KB` | **最终实机主网黄金权重（FP32, Opset 13, 输入 `[1, 186]` → 输出 `[1, 6]`）**，已去除动态算子，直接对应 `WLR_Code.ioc` 中的 STM32Cube.AI 导入模型，也可用于 ONNXRuntime Sim2Sim 仿真验证 |
