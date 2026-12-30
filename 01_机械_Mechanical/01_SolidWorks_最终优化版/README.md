@@ -76,7 +76,7 @@
 | <img src="STEP_加工零件包/previews/Leg_Rod_A_35.jpg" width="130"> | [`Connecting_Rod_A_35.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Connecting_Rod_A_35.STEP) | **闭链连杆 A**（厚 3.0 mm，中心距 60 mm，双端 Ø8 孔，与连杆 C 通用同款小轴套） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_Rod_B_Rocker_30.jpg" width="130"> | [`Connecting_Rod_B_Rocker_30.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Connecting_Rod_B_Rocker_30.STEP) | **膝部摇杆连杆 B**（厚 5.0 mm） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_Rod_C_29.jpg" width="130"> | [`Connecting_Rod_C_29.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Connecting_Rod_C_29.STEP) | **闭链短连杆 C**（厚 3.0 mm） | 2 |
-| <img src="STEP_加工零件包/previews/Leg_Wheel_Tire.jpg" width="130"> | [`Wheel_Tire_OD80_W30.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Wheel_Tire_OD80_W30.STEP) | **聚氨酯轮胎 / 外轮圈**（OD 80 × 宽 30 mm） | 2 |
+| <img src="STEP_加工零件包/previews/Leg_Wheel_Tire.jpg" width="130"> | [`Wheel_Tire_OD80_W30.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Wheel_Tire_OD80_W30.STEP) | **PU 聚氨酯轮胎 / 外轮圈**（OD 80 × 宽 30 mm，套在 DM-H6215 轮毂电机外圈） | 2 |
 
 #### 2.3 关节黑色 POM 连杆轴套与 0.9 mm 薄垫圈
 
