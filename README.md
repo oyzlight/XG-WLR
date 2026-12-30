@@ -81,7 +81,7 @@
 <summary><b>点击展开：仓库完整目录结构</b></summary>
 
 ```text
-Wheel_legged_RL/
+XG-WLR/
 ├── 01_机械_Mechanical/                       # 最终优化版机械全套资料
 │   ├── 01_SolidWorks_最终优化版/             # Robot_WLR_Final.SLDASM + parts/ + 44 件纯加工 STEP 包与预览图
 │   ├── 02_URDF与USD模型/                     # robot.urdf (222 STL) + Isaac Lab 精简 3 文件闭环 USD
@@ -258,7 +258,7 @@ flowchart LR
   author       = {oyzlight},
   title        = {Wheel\_legged\_RL: Open-Source Closed-Chain Wheel-Legged Robot with Isaac Lab RL and STM32H723 Sim2Real Deployment},
   year         = {2026},
-  howpublished = {\url{https://github.com/oyzlight/Wheel_legged_RL}}
+  howpublished = {\url{https://github.com/oyzlight/XG-WLR}}
 }
 ```
 

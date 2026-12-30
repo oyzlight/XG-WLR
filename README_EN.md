@@ -136,7 +136,7 @@ flowchart LR
   author       = {oyzlight},
   title        = {Wheel\_legged\_RL: Open-Source Closed-Chain Wheel-Legged Robot with Isaac Lab RL and STM32H723 Sim2Real Deployment},
   year         = {2026},
-  howpublished = {\url{https://github.com/oyzlight/Wheel_legged_RL}}
+  howpublished = {\url{https://github.com/oyzlight/XG-WLR}}
 }
 ```
 
