@@ -227,7 +227,8 @@ flowchart LR
 ### 致谢（Acknowledgements）
 1. **合肥工业大学 · 苍穹竞技机器人队（HFUT Skywalker）**：*《【RM2026-桌面串联式轮腿调试平台开源】合肥工业大学-苍穹战队》*（机械结构构型参考）
 2. **复旦大学 · 星云 EGA 战队**：*《【RM2026 复旦大学星云EGA战队】平衡步兵强化学习控制训练/部署开源》*（[yly-true/fudan_rl_wheel_leg](https://github.com/yly-true/fudan_rl_wheel_leg)，强化学习部署思路参考）
-3. **Isaac Lab / `robot_lab`**、**MuJoCo**、**达妙科技（DM-MC02 / DM-J4310 / DM-H6215）**
+3. 特别感谢范佬（[fan-ziqi](https://github.com/fan-ziqi)）开源的 [robot_lab](https://github.com/fan-ziqi/robot_lab)。本项目基于 robot_lab v2.3.2 和 Isaac Lab 构建闭链轮腿机器人的强化学习训练环境。
+4. **Isaac Lab**、**MuJoCo**、**达妙科技（DM-MC02 / DM-J4310 / DM-H6215）**
 
 ### 引用（Citation）
 如果本项目对你的研究、毕设或工程复刻有帮助，欢迎点一颗 **Star ⭐** 并按如下格式引用：

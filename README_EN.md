@@ -104,7 +104,8 @@ flowchart LR
 
 - **HFUT Skywalker Team** (*RM2026 Desktop Serial Wheel-Legged Platform* — mechanical inspiration)
 - **Fudan University EGA Team** ([yly-true/fudan_rl_wheel_leg](https://github.com/yly-true/fudan_rl_wheel_leg) — RL deployment inspiration)
-- **Isaac Lab / `robot_lab`**, **MuJoCo**, **Damiao Technology**
+- Special thanks to [fan-ziqi](https://github.com/fan-ziqi) for [robot_lab](https://github.com/fan-ziqi/robot_lab). Our closed-chain wheel-legged training environment builds on robot_lab v2.3.2 and Isaac Lab.
+- **Isaac Lab**, **MuJoCo**, **Damiao Technology**
 
 ```bibtex
 @misc{oyzlight2026wheel_legged_rl,
