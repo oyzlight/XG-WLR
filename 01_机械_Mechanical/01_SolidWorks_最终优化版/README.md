@@ -28,11 +28,11 @@
 
 | 零件预览 | 文件名 | 零件说明 | 推荐材质 / 工艺 | 整机数量 |
 | :---: | :--- | :--- | :--- | :---: |
-| <img src="STEP_加工零件包/previews/Upper_Panel_Al6061_v2.jpg" width="130"> | [`Upper_Panel_Al6061_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Upper_Panel_Al6061_v2.STEP) | **上板（纯平 3.0 mm）**：含中部 T 型槽、统一 Ø3.40 M3 孔、后缘双 `5.2×3.8 mm` 磁铁贯通槽（配 **`5×5×3 mm`** 方块强磁，**AB 胶固定**） | 6061 铝合金 CNC | 1 |
+| <img src="STEP_加工零件包/previews/Upper_Panel_Al6061_v2.jpg" width="130"> | [`Upper_Panel_Al6061_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Upper_Panel_Al6061_v2.STEP) | **上板（纯平 3.0 mm）**：含中部 T 型槽、统一 Ø3.40 M3 孔、后缘双 `5.2×3.5 mm` 磁铁贯通槽（中心距 `122.2 mm`，配 **`5×5×3 mm`** 方块强磁，**AB 胶固定**） | 6061 铝合金 CNC | 1 |
 | <img src="STEP_加工零件包/previews/Lower_Panel_Al6061_v2.jpg" width="130"> | [`Lower_Panel_Al6061_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Lower_Panel_Al6061_v2.STEP) | **下板（3.0 mm）**：含统一 Ø3.40 M3 固定块安装孔 | 6061 铝合金 CNC | 1 |
 | <img src="STEP_加工零件包/previews/Plate_side_left_v2.jpg" width="130"> | [`Plate_side_left_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Plate_side_left_v2.STEP) | **左侧板**：含 PCD Ø20 上 3×M3 90° 沉头孔 | 6061 铝合金 CNC | 1 |
 | <img src="STEP_加工零件包/previews/Plate_side_right_v2.jpg" width="130"> | [`Plate_side_right_v2.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Plate_side_right_v2.STEP) | **右侧板**：含 PCD Ø20 上 3×M3 90° 沉头孔 | 6061 铝合金 CNC | 1 |
-| <img src="STEP_加工零件包/previews/Rear_Panel_Al6061.jpg" width="130"> | [`Rear_Panel_Al6061.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Rear_Panel_Al6061.STEP) | **后板（2.5 mm）**：含底部合页孔、散热槽与顶部双磁铁贯通镂空槽（中心距 `122.2 mm` / `±61.1 mm` 与上板对齐，槽宽 `3.8 mm`、从顶边向下 `9 mm`、全厚 `2.5 mm` 贯通镂空；配 **`5×5×3 mm`** 方块强磁与上板配对吸合，**AB 胶固定**） | 6061 铝合金 CNC | 1 |
+| <img src="STEP_加工零件包/previews/Rear_Panel_Al6061.jpg" width="130"> | [`Rear_Panel_Al6061.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Rear_Panel_Al6061.STEP) | **后板（2.5 mm）**：含底部合页孔、散热槽与顶部双磁铁贯通镂空槽（中心距 `122.2 mm` / `±61.1 mm` 与上板对齐，正方形 `5.2×5.2 mm` 从顶边向下贯通镂空；配 **`5×5×3 mm`** 方块强磁与上板正对吸合，**AB 胶固定**） | 6061 铝合金 CNC | 1 |
 | <img src="STEP_加工零件包/previews/Front_Panel_ABS_Black.jpg" width="130"> | [`Front_Panel_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Front_Panel_ABS_Black.STEP) | **前面板（屏幕面）** | 黑色 ABS（CNC / 打印） | 1 |
 | <img src="STEP_加工零件包/previews/Battery_Box_ABS_Black.jpg" width="130"> | [`Battery_Box_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Battery_Box_ABS_Black.STEP) | **内置电池仓**（实机配用 6S 2200 mAh 电池，内部兼容空间 `135×43×42 mm`） | 黑色 ABS | 1 |
 | <img src="STEP_加工零件包/previews/Battery_Lid_ABS_Black.jpg" width="130"> | [`Battery_Lid_ABS_Black.STEP`](STEP_加工零件包/01_机身与外壳_Chassis/Battery_Lid_ABS_Black.STEP) | **电池仓盖** | 黑色 ABS | 1 |
