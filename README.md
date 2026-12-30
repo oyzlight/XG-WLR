@@ -1,35 +1,72 @@
-**简体中文** · [English](README_EN.md)
+<div align="center">
 
-# 闭链轮腿机器人
+<b>简体中文</b>　·　<a href="README_EN.md">English</a>
 
-![SolidWorks · 闭链轮腿机器人](docs/media/wlr_motion.gif)
+<h1>闭链轮腿机器人</h1>
 
-[复刻指南](#quickstart) · [文件索引](#nav) · [动作对照](#demo) · [系统架构](#arch) · [结构演示](#structure) · [常见问题](#faq) · [Bilibili](https://www.bilibili.com/video/BV1VfSuztE96/) · [MIT](LICENSE)
+在 Isaac Lab 中训练，在单颗 STM32H723 上运行强化学习策略。
 
-<a id="highlights"></a>
+<p><a href="#structure"><img width="100%" src="docs/media/wlr_motion.gif" alt="SolidWorks · 闭链轮腿机器人"></a></p>
 
-每条腿由两台机身上的髋电机驱动。两组 27∶27 齿轮分别带动短曲柄和大腿主连杆，两个闭环共同确定轮轴位置。上图为 SolidWorks 装配体拖动轮轴时的联动过程。
+[动作对照](#demo)　·　[快速索引](#nav)　·　[复刻指南](#quickstart)　·　[控制架构](#arch)　·　[整机参数](#specs)　·　[致谢](#ack)
 
-策略在 Isaac Lab 中训练，在达妙 DM-MC02 的 STM32H723 上运行。整机含电池约 **4.2 kg**，控制频率 **500 Hz**，策略每 **10 ms** 更新一次。
+</div>
 
-<a id="quickstart"></a>
-## 四步复刻指南
+<a id="demo"></a>
+## 原地跳跃 · 仿真与实机
 
-| 步骤 | 操作 | 对照资料 |
-| --- | --- | --- |
-| **01 机械装配** | 先选齿轮版本，再按清单加工。前髋优先选 11 mm 矮齿轮配 3 mm 垫圈，后髋用 21.4 mm 高齿轮。 | [装配与加工清单](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) |
-| **02 接线与配置** | 六台电机通过达妙轮足分电板接入两条 CAN 总线，每侧三台。电机选 MIT 模式，CAN 速率设为 1 Mbps。按表逐台设置 ESC_ID 和 MST_ID，ELRS 接收机接 USART1。 | [引脚表](02_硬件_Hardware/README.md#pins) · [电机 ID](02_硬件_Hardware/README.md#can) |
-| **03 烧录与标定** | 烧录固件，使用同一构建的 AXF 文件。固定机身并确认六台电机失能、自启锁停后，按机械参考位标定四髋，逐台回读零点。 | [固件](03_软件_Software/01_STM32H723实机固件/README.md) · [标定工具](03_软件_Software/03_PC上位机调试工具/README.md) |
-| **04 验证与训练** | 先核对电机方向和传感器坐标。需要重新训练时，使用闭链 USD 和课程训练脚本，导出模型后核对观测与动作顺序。 | [仿真模型](01_机械_Mechanical/02_URDF与USD模型/README.md) · [训练与导出](03_软件_Software/02_RL训练环境与权重/README.md) |
+左侧为 Isaac Lab 仿真，右侧为实机慢放。对照起跳、腾空和落地后的姿态恢复。
 
-> **标定前请核对映射。** 上位机显示的编号、固件槽位和总线地址可能不同。请对照[电机注册代码](03_软件_Software/01_STM32H723实机固件/BSP/Motor/dm_motor.c)与实际接线，无法确认时保持失能。
+<img src="docs/media/jump_pair.gif" width="100%" alt="仿真和实机原地跳跃慢放">
+
+[▶ 观看完整实机演示](https://www.bilibili.com/video/BV1VfSuztE96/)　 ·　 [MIT License](LICENSE)
+
+<details>
+<summary>更多动作视频（12 段） · 台阶、起身、自旋与侧身平衡</summary>
+
+| 实机 · 助跑跃上单级台阶 | 仿真 · 连续上四级台阶 |
+| :---: | :---: |
+| <img src="docs/media/real_stair_up.gif" width="430" alt="实机 · 助跑跃上单级台阶"> | <img src="docs/media/sim_stair_ascent.gif" width="430" alt="仿真 · 连续上四级台阶"> |
+
+| 实机 · 倒地起身 | 仿真 · 倒置恢复 |
+| :---: | :---: |
+| <img src="docs/media/real_recover.gif" width="430" alt="实机 · 倒地起身"> | <img src="docs/media/sim_recover_180.gif" width="430" alt="仿真 · 倒置恢复"> |
+
+| 实机 · 原地跳跃 | 仿真 · 原地跳跃 |
+| :---: | :---: |
+| <img src="docs/media/real_jump.gif" width="430" alt="实机 · 原地跳跃"> | <img src="docs/media/sim_jump.gif" width="430" alt="仿真 · 原地跳跃"> |
+
+| 实机 · 单级落地 | 仿真 · 下楼梯 |
+| :---: | :---: |
+| <img src="docs/media/real_stair_drop.gif" width="430" alt="实机 · 单级落地"> | <img src="docs/media/sim_stair_descent.gif" width="430" alt="仿真 · 下楼梯"> |
+
+| 实机 · 高速自旋 | 仿真 · 高速自旋 |
+| :---: | :---: |
+| <img src="docs/media/real_spin.gif" width="430" alt="实机 · 高速自旋"> | <img src="docs/media/sim_spin.gif" width="430" alt="仿真 · 高速自旋"> |
+
+| 实机 · 侧身平衡 | 仿真 · 飞坡 |
+| :---: | :---: |
+| <img src="docs/media/real_roll_balance.gif" width="430" alt="实机 · 侧身平衡"> | <img src="docs/media/sim_ramp_fly.gif" width="430" alt="仿真 · 飞坡"> |
+
+</details>
 
 <a id="nav"></a>
-## 文件索引
+## 快速索引
+
+| 目标 | 先读 | 直接打开 |
+| --- | --- | --- |
+| **复刻机械** | [加工清单与齿轮选型](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) | [总装](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_WLR_Final.SLDASM) · [44 个 STEP 文件](01_机械_Mechanical/01_SolidWorks_最终优化版/STEP_加工零件包/) |
+| **连接硬件** | [物料与接线](02_硬件_Hardware/README.md) | [引脚表](02_硬件_Hardware/README.md#pins) · [电机 ID](02_硬件_Hardware/README.md#can) |
+| **训练策略** | [训练与模型导出](03_软件_Software/02_RL训练环境与权重/README.md) | [闭链 USD](01_机械_Mechanical/02_URDF与USD模型/README.md) · [课程脚本](03_软件_Software/02_RL训练环境与权重/scripts/train_wlr_four_mode_curriculum.py) · [预训练权重](03_软件_Software/02_RL训练环境与权重/weights/) |
+| **部署到实机** | [STM32H723 固件](03_软件_Software/01_STM32H723实机固件/README.md) | [固件与符号文件](03_软件_Software/01_STM32H723实机固件/release/) · [推理调度](03_软件_Software/01_STM32H723实机固件/Core/Src/freertos.c) |
+| **标定与诊断** | [SWD 调试工具](03_软件_Software/03_PC上位机调试工具/README.md) | [四髋标定](03_软件_Software/03_PC上位机调试工具/wlr_zero_calib_gui.py) · [电机诊断](03_软件_Software/03_PC上位机调试工具/wlr_motor_diag_gui.py) · [波形](03_软件_Software/03_PC上位机调试工具/wlr_telemetry_gui.py) |
+
+<details>
+<summary>展开全部文件路径与模型入口</summary>
 
 | 模块 | 资料 | 直接打开 |
 | --- | --- | --- |
-| **机械总览** | 机械结构与仿真资产入口 | [**`01_机械_Mechanical/`**](01_机械_Mechanical/README.md) |
+| **机械总览** | 机械结构与仿真资产入口 | [机械总览](01_机械_Mechanical/README.md) |
 | **SolidWorks** | 整机总装与统一零件库 | [`Robot_WLR_Final.SLDASM`](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_WLR_Final.SLDASM) · [`parts/`](01_机械_Mechanical/01_SolidWorks_最终优化版/parts/) |
 | **加工件** | 44 个 STEP 文件，含备选件 | [图解加工清单](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) · [`STEP_加工零件包/`](01_机械_Mechanical/01_SolidWorks_最终优化版/STEP_加工零件包/) |
 | **URDF & USD** | 网格与 Isaac Lab 闭环模型 | [`robot.urdf`](01_机械_Mechanical/02_URDF与USD模型/URDF/robot.urdf) · [训练入口 `.usda`](01_机械_Mechanical/02_URDF与USD模型/USD_IsaacLab/robot_wlr_range_checked.usda) · [说明](01_机械_Mechanical/02_URDF与USD模型/README.md) |
@@ -37,6 +74,8 @@
 | **STM32 固件** | V8.4 实机源码与直刷 `.hex` | [固件说明 `README.md`](03_软件_Software/01_STM32H723实机固件/README.md) · [成品 `WLR_Code.hex`](03_软件_Software/01_STM32H723实机固件/release/WLR_Code.hex) |
 | **RL 训练** | 闭链任务、脚本与策略权重 | [RL 说明 `README.md`](03_软件_Software/02_RL训练环境与权重/README.md) · [预训练 `.onnx`](03_软件_Software/02_RL训练环境与权重/weights/wlr_four_mode_policy_GOLDEN_StageD8.onnx) |
 | **PC 上位机** | SWD 标定 / 诊断 / 实时波形 | [上位机说明 `README.md`](03_软件_Software/03_PC上位机调试工具/README.md) · [`wlr_zero_calib_gui.py`](03_软件_Software/03_PC上位机调试工具/wlr_zero_calib_gui.py) |
+
+</details>
 
 <details>
 <summary><b>点击展开：仓库完整目录结构</b></summary>
@@ -63,42 +102,24 @@ Wheel_legged_RL/
 
 </details>
 
----
+<a id="quickstart"></a>
+## 四步复刻指南
 
-<a id="demo"></a>
-## 仿真与实机对照
+| 步骤 | 操作 | 对照资料 |
+| --- | --- | --- |
+| **01 机械装配** | 先选齿轮版本，再按清单加工。前髋优先选 11 mm 矮齿轮配 3 mm 垫圈，后髋用 21.4 mm 高齿轮。 | [装配与加工清单](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) |
+| **02 接线与配置** | 六台电机通过达妙轮足分电板接入两条 CAN 总线，每侧三台。电机选 MIT 模式，CAN 速率设为 1 Mbps。按表逐台设置 ESC_ID 和 MST_ID，ELRS 接收机接 USART1。 | [引脚表](02_硬件_Hardware/README.md#pins) · [电机 ID](02_硬件_Hardware/README.md#can) |
+| **03 烧录与标定** | 烧录固件，使用同一构建的 AXF 文件。固定机身并确认六台电机失能、自启锁停后，按机械参考位标定四髋，逐台回读零点。 | [固件](03_软件_Software/01_STM32H723实机固件/README.md) · [标定工具](03_软件_Software/03_PC上位机调试工具/README.md) |
+| **04 验证与训练** | 先核对电机方向和传感器坐标。需要重新训练时，使用闭链 USD 和课程训练脚本，导出模型后核对观测与动作顺序。 | [仿真模型](01_机械_Mechanical/02_URDF与USD模型/README.md) · [训练与导出](03_软件_Software/02_RL训练环境与权重/README.md) |
 
-| 实机 · 助跑跃上单级台阶 | 仿真 · 连续上四级台阶 |
-| :---: | :---: |
-| <img src="docs/media/real_stair_up.gif" width="430" alt="实机 · 助跑跃上单级台阶"> | <img src="docs/media/sim_stair_ascent.gif" width="430" alt="仿真 · 连续上四级台阶"> |
+> **标定前请核对映射。** 上位机显示的编号、固件槽位和总线地址可能不同。请对照[电机注册代码](03_软件_Software/01_STM32H723实机固件/BSP/Motor/dm_motor.c)与实际接线，无法确认时保持失能。
 
-<details>
-<summary>展开其余 10 段动作演示</summary>
+<a id="highlights"></a>
 
-| 实机 · 倒地起身 | 仿真 · 倒置恢复 |
-| :---: | :---: |
-| <img src="docs/media/real_recover.gif" width="430" alt="实机 · 倒地起身"> | <img src="docs/media/sim_recover_180.gif" width="430" alt="仿真 · 倒置恢复"> |
-
-| 实机 · 原地跳跃 | 仿真 · 原地跳跃 |
-| :---: | :---: |
-| <img src="docs/media/real_jump.gif" width="430" alt="实机 · 原地跳跃"> | <img src="docs/media/sim_jump.gif" width="430" alt="仿真 · 原地跳跃"> |
-
-| 实机 · 单级落地 | 仿真 · 下楼梯 |
-| :---: | :---: |
-| <img src="docs/media/real_stair_drop.gif" width="430" alt="实机 · 单级落地"> | <img src="docs/media/sim_stair_descent.gif" width="430" alt="仿真 · 下楼梯"> |
-
-| 实机 · 高速自旋 | 仿真 · 高速自旋 |
-| :---: | :---: |
-| <img src="docs/media/real_spin.gif" width="430" alt="实机 · 高速自旋"> | <img src="docs/media/sim_spin.gif" width="430" alt="仿真 · 高速自旋"> |
-
-| 实机 · 侧身平衡 | 仿真 · 飞坡 |
-| :---: | :---: |
-| <img src="docs/media/real_roll_balance.gif" width="430" alt="实机 · 侧身平衡"> | <img src="docs/media/sim_ramp_fly.gif" width="430" alt="仿真 · 飞坡"> |
-
-</details>
+每条腿的两台髋电机分别驱动短曲柄和大腿主连杆。两个闭环共同确定轮轴的位置，膝关节无需单独安装电机。
 
 <a id="arch"></a>
-## 从仿真到实机
+## 控制架构
 
 | 环节 | 数据与控制 |
 | --- | --- |
@@ -107,7 +128,6 @@ Wheel_legged_RL/
 | 执行 | 实机采用 MIT 控制。仿真中另有轮心力控制分支，按 τ = JᵀF 将轮心力映射为髋关节力矩。 |
 
 [观测构造](03_软件_Software/01_STM32H723实机固件/Core/Src/policy_observation.c) · [仿真控制](03_软件_Software/02_RL训练环境与权重/isaac_lab_task/closed_chain_balance/balance_env.py) · [实机调度](03_软件_Software/01_STM32H723实机固件/Core/Src/freertos.c)
-
 
 ```mermaid
 flowchart LR
@@ -132,13 +152,13 @@ flowchart LR
 <a id="structure"></a>
 ## 整机结构预览与 3D 爆炸演示
 
-### 1. 最终优化版整机视图
+### 总装视图
 
 | 机身俯视与前上等轴测特写 | 整机四视图 |
 | :---: | :---: |
 | <img src="01_机械_Mechanical/03_配图与爆炸演示视频/01_整机俯视与等轴测特写.jpg" width="440" alt="整机俯视与等轴测特写"> | <img src="01_机械_Mechanical/03_配图与爆炸演示视频/02_整机四视图.jpg" width="440" alt="整机四视图"> |
 
-### 2. 3D 爆炸与关键装配演示（内嵌播放）
+### 拆解与装配
 
 | 全机全局爆炸演示（18 秒） | 侧板 × 绿色玻璃纤维双轴内支撑套 5 步安装演示（15 秒） |
 | :---: | :---: |

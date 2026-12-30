@@ -1,51 +1,32 @@
-[简体中文](README.md) · **English**
+<div align="center">
 
-# Wheel_legged_RL
+<a href="README.md">简体中文</a>　·　<b>English</b>
 
-![SolidWorks · Wheel_legged_RL](docs/media/wlr_motion.gif)
+<h1>Closed-chain wheel-legged robot</h1>
 
-[Build guide](#quickstart) · [Files](#nav) · [Motion](#demo) · [Architecture](#arch) · [Specs](#specs) · [Bilibili](https://www.bilibili.com/video/BV1VfSuztE96/) · [MIT](LICENSE)
+Trained in Isaac Lab. The policy runs on a single STM32H723 microcontroller.
 
-<a id="highlights"></a>
+<p><a href="#structure"><img width="100%" src="docs/media/wlr_motion.gif" alt="SolidWorks · Closed-chain wheel-legged robot"></a></p>
 
-Two chassis-mounted hip motors drive each closed-chain leg. The animation shows a wheel axle being moved in the SolidWorks assembly. The STM32H723 runs the policy at 100 Hz inside a 500 Hz control loop.
+[Sim2Real](#demo)　·　[Quick links](#nav)　·　[Build guide](#quickstart)　·　[Control](#arch)　·　[Specs](#specs)　·　[Credits](#ack)
 
-<a id="quickstart"></a>
-## 4-Step Replication Workflow
-
-1. **Manufacture & Assemble**: Machine parts from `STEP_加工零件包/` (44 STEP files including alternatives) and assemble using `Robot_WLR_Final.SLDASM` and the [6-joint POM bushing diagram](01_机械_Mechanical/03_配图与爆炸演示视频/03_闭链六连杆黑色POM轴套位置标注.jpg).
-2. **Wire and configure the motors.** The Damiao distribution board carries power and two CAN buses. Each bus serves three motors. Select MIT mode, set Classic CAN to 1 Mbps and assign each motor its [ESC_ID and MST_ID](02_硬件_Hardware/README.md#can). Connect the ELRS receiver to USART1.
-3. **Flash & Calibrate (Zero-Keil Path)**: Flash [`WLR_Code.hex`](03_软件_Software/01_STM32H723实机固件/release/WLR_Code.hex) via DAPLink/ST-Link, then run `wlr_motor_diag_gui.py` and `wlr_zero_calib_gui.py` over SWD to verify motor health and save 4-hip zero offsets (`0xFE`).
-4. **Retrain / Customize in Isaac Lab**: Drop `USD_IsaacLab/` and `closed_chain_balance/` into [`robot_lab v2.3.2`](https://github.com/fan-ziqi/robot_lab), run `train_wlr_four_mode_curriculum.py`, and export directly to STM32H723 via `export_sim2sim_and_stm32h723.py`.
-
----
-
-> Before saving encoder zeros, support the chassis and confirm all six motors are disabled. Check the firmware registration table against the physical wiring. GUI labels and CAN addresses can differ.
-
-<a id="nav"></a>
-## Quick Index
-
-| Module | Contents | Direct Links |
-| :--- | :--- | :--- |
-| **Mechanical Overview** | Full mechanical design & simulation assets | [`01_机械_Mechanical/README.md`](01_机械_Mechanical/README.md) |
-| **SolidWorks & 44 STEPs** | Final assembly & motor-stripped machining STEPs | [Parts & Machining Guide](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) · [`Robot_WLR_Final.SLDASM`](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_WLR_Final.SLDASM) |
-| **URDF & Isaac Lab USD** | `robot.urdf` (`222` STLs) + streamlined 3-file closed-loop Isaac Lab USD | [URDF/USD Guide](01_机械_Mechanical/02_URDF与USD模型/README.md) · [`robot_wlr_range_checked.usda`](01_机械_Mechanical/02_URDF与USD模型/USD_IsaacLab/robot_wlr_range_checked.usda) |
-| **Hardware & Pinout** | Complete BOM, 17-pin STM32H723 table, dual-FDCAN motor IDs & ELRS channels | [`02_硬件_Hardware/README.md`](02_硬件_Hardware/README.md) |
-| **STM32H723 Firmware** | V8.4 RTOS + Cube.AI sources, `.ioc`, Keil project & prebuilt `WLR_Code.hex`/`.axf` | [Firmware Guide](03_软件_Software/01_STM32H723实机固件/README.md) · [`WLR_Code.hex`](03_软件_Software/01_STM32H723实机固件/release/WLR_Code.hex) |
-| **RL Training & Weights** | 18-file closed-chain Isaac Lab task, training/export scripts & golden FP32 ONNX | [RL Guide](03_软件_Software/02_RL训练环境与权重/README.md) · [`GOLDEN_StageD8.onnx`](03_软件_Software/02_RL训练环境与权重/weights/wlr_four_mode_policy_GOLDEN_StageD8.onnx) |
-| **PC SWD GUI Tools** | Zero calibration, 6-motor diagnostics & live telemetry/CSV logger (`pyocd`) | [GUI Guide](03_软件_Software/03_PC上位机调试工具/README.md) · [`wlr_zero_calib_gui.py`](03_软件_Software/03_PC上位机调试工具/wlr_zero_calib_gui.py) |
-
----
+</div>
 
 <a id="demo"></a>
-## Simulation and hardware
+## Standing jump · simulation and hardware
+
+Isaac Lab on the left, hardware on the right. Slow motion shows takeoff, flight and recovery after landing.
+
+<img src="docs/media/jump_pair.gif" width="100%" alt="Standing jump comparison">
+
+[▶ Watch the full hardware demo](https://www.bilibili.com/video/BV1VfSuztE96/)　 ·　 [MIT License](LICENSE)
+
+<details>
+<summary>12 more clips · stairs, recovery, spinning and balance</summary>
 
 | Robot · single step | Isaac Lab · four steps |
 | :---: | :---: |
 | <img src="docs/media/real_stair_up.gif" width="430" alt="Robot · single step"> | <img src="docs/media/sim_stair_ascent.gif" width="430" alt="Isaac Lab · four steps"> |
-
-<details>
-<summary>More motions · 10 clips</summary>
 
 | Robot · Fall recovery | Simulation · inverted recovery |
 | :---: | :---: |
@@ -69,8 +50,50 @@ Two chassis-mounted hip motors drive each closed-chain leg. The animation shows 
 
 </details>
 
+<a id="nav"></a>
+## Quick links
+
+| Goal | Start here | Files |
+| --- | --- | --- |
+| **Build the robot** | [Parts and gear options](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) | [Assembly](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_WLR_Final.SLDASM) · [44 STEP files](01_机械_Mechanical/01_SolidWorks_最终优化版/STEP_加工零件包/) |
+| **Wire the motors** | [Hardware guide](02_硬件_Hardware/README.md) | [Pinout](02_硬件_Hardware/README.md#pins) · [Motor IDs](02_硬件_Hardware/README.md#can) |
+| **Train a policy** | [Training and export](03_软件_Software/02_RL训练环境与权重/README.md) | [USD](01_机械_Mechanical/02_URDF与USD模型/README.md) · [Curriculum](03_软件_Software/02_RL训练环境与权重/scripts/train_wlr_four_mode_curriculum.py) · [Weights](03_软件_Software/02_RL训练环境与权重/weights/) |
+| **Deploy to hardware** | [Firmware guide](03_软件_Software/01_STM32H723实机固件/README.md) | [HEX and AXF](03_软件_Software/01_STM32H723实机固件/release/) · [Inference](03_软件_Software/01_STM32H723实机固件/Core/Src/freertos.c) |
+| **Calibrate and test** | [SWD tools](03_软件_Software/03_PC上位机调试工具/README.md) | [Calibration](03_软件_Software/03_PC上位机调试工具/wlr_zero_calib_gui.py) · [Diagnostics](03_软件_Software/03_PC上位机调试工具/wlr_motor_diag_gui.py) · [Telemetry](03_软件_Software/03_PC上位机调试工具/wlr_telemetry_gui.py) |
+
+<details>
+<summary>All file paths and model entry points</summary>
+
+| Module | Contents | Direct Links |
+| :--- | :--- | :--- |
+| **Mechanical Overview** | Full mechanical design & simulation assets | [`01_机械_Mechanical/README.md`](01_机械_Mechanical/README.md) |
+| **SolidWorks & 44 STEPs** | Final assembly & motor-stripped machining STEPs | [Parts & Machining Guide](01_机械_Mechanical/01_SolidWorks_最终优化版/README.md) · [`Robot_WLR_Final.SLDASM`](01_机械_Mechanical/01_SolidWorks_最终优化版/Robot_WLR_Final.SLDASM) |
+| **URDF & Isaac Lab USD** | `robot.urdf` (`222` STLs) + streamlined 3-file closed-loop Isaac Lab USD | [URDF/USD Guide](01_机械_Mechanical/02_URDF与USD模型/README.md) · [`robot_wlr_range_checked.usda`](01_机械_Mechanical/02_URDF与USD模型/USD_IsaacLab/robot_wlr_range_checked.usda) |
+| **Hardware & Pinout** | Complete BOM, 17-pin STM32H723 table, dual-FDCAN motor IDs & ELRS channels | [`02_硬件_Hardware/README.md`](02_硬件_Hardware/README.md) |
+| **STM32H723 Firmware** | V8.4 RTOS + Cube.AI sources, `.ioc`, Keil project & prebuilt `WLR_Code.hex`/`.axf` | [Firmware Guide](03_软件_Software/01_STM32H723实机固件/README.md) · [`WLR_Code.hex`](03_软件_Software/01_STM32H723实机固件/release/WLR_Code.hex) |
+| **RL Training & Weights** | 18-file closed-chain Isaac Lab task, training/export scripts & golden FP32 ONNX | [RL Guide](03_软件_Software/02_RL训练环境与权重/README.md) · [`GOLDEN_StageD8.onnx`](03_软件_Software/02_RL训练环境与权重/weights/wlr_four_mode_policy_GOLDEN_StageD8.onnx) |
+| **PC SWD GUI Tools** | Zero calibration, 6-motor diagnostics & live telemetry/CSV logger (`pyocd`) | [GUI Guide](03_软件_Software/03_PC上位机调试工具/README.md) · [`wlr_zero_calib_gui.py`](03_软件_Software/03_PC上位机调试工具/wlr_zero_calib_gui.py) |
+
+</details>
+
+<a id="quickstart"></a>
+## Build guide
+
+1. **Manufacture & Assemble**: Machine parts from `STEP_加工零件包/` (44 STEP files including alternatives) and assemble using `Robot_WLR_Final.SLDASM` and the [6-joint POM bushing diagram](01_机械_Mechanical/03_配图与爆炸演示视频/03_闭链六连杆黑色POM轴套位置标注.jpg).
+2. **Wire and configure the motors.** The Damiao distribution board carries power and two CAN buses. Each bus serves three motors. Select MIT mode, set Classic CAN to 1 Mbps and assign each motor its [ESC_ID and MST_ID](02_硬件_Hardware/README.md#can). Connect the ELRS receiver to USART1.
+3. **Flash and calibrate**: Flash [`WLR_Code.hex`](03_软件_Software/01_STM32H723实机固件/release/WLR_Code.hex) via DAPLink/ST-Link, then run `wlr_motor_diag_gui.py` and `wlr_zero_calib_gui.py` over SWD to verify motor health and save 4-hip zero offsets (`0xFE`).
+4. **Retrain in Isaac Lab**: Drop `USD_IsaacLab/` and `closed_chain_balance/` into [`robot_lab v2.3.2`](https://github.com/fan-ziqi/robot_lab), run `train_wlr_four_mode_curriculum.py`, and export directly to STM32H723 via `export_sim2sim_and_stm32h723.py`.
+
+> Before saving encoder zeros, support the chassis and confirm all six motors are disabled. Check the firmware registration table against the physical wiring. GUI labels and CAN addresses can differ.
+
+<a id="highlights"></a>
+
+Two motors on each side drive the crank and upper link through separate 1:1 gear pairs. The closed loops constrain the wheel axle without a knee motor.
+
 <a id="arch"></a>
-## End-to-End Sim2Real Pipeline
+## Control architecture
+
+Five 35-value observations and 11 task conditions form the 186-value input. The policy supplies targets for four hip angles and two wheel speeds. The 500 Hz motor loop runs five times per policy update.
 
 ```mermaid
 flowchart LR
@@ -85,6 +108,7 @@ flowchart LR
 ---
 
 <a id="specs"></a>
+<a id="structure"></a>
 ## Key Specifications
 
 | Item | Specification |
