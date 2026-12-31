@@ -52,13 +52,18 @@
 #### 2.1 齿轮、压盘与同轴传动件
 
 > [!IMPORTANT]
-> **前后髋齿轮选型**　前髋（HIP_1 / Input_A）用内层矮齿轮，后髋（HIP_2 / Input_B）用 21.4 mm 外层高齿轮。前髋优先选 11 mm 光滑圆柱凸台版（外径 35 mm）配 3 mm 垫圈，CAD 备选为 12.5 mm 版配 4 mm 垫片。两套择一，勿混用。总装前后面板方向与实机互为镜像，装配后核对电机映射与方向。
+> **前后髋齿轮选型与零误差对齐说明**
+> - **【实机首选（零垫片完全对齐）】**：前髋（`HIP_1 / Input_A`）选 **`11.5 mm` 光滑圆柱凸台版**（`RearMotor_DriveGear_27T_T11p5.STEP`，底凸台已加长至 `5.5 mm` + 齿宽 `6.0 mm`），后髋（`HIP_2 / Input_B`）选 **`21.4 mm` 一体高齿轮**（`Gear_Input_B_Integral_27T_L21p4.STEP`），**中间从动双齿轮与侧板之间垫 `3.0 mm` 机身侧垫圈**（`MainGear_Chassis_Washer_OD36_T3.STEP`）。**前后髋电机端均无需额外加垫片（`0 mm`）**，前髋齿面 `5.5~11.5 mm` 与中间内层齿轮 A **0.00 mm 完全对齐**，后髋齿面 `14.9~21.4 mm` 与中间外层齿轮 B（`13.9~26.5 mm`）**100% 全齿宽啮合**。
+> - **【CAD 备选】**：前髋 `12.5 mm` 版（`Gear_Input_A_27T_T12p5.STEP`）配中间 `4.0 mm` 大垫片（`Center48_Rear_Spacer_OD36_ID11p82_T4.STEP`）。两套择一，勿混用。
+> - 总装前后面板方向与实机互为镜像，装配后核对电机映射与方向。
+
+![前后髋齿轮 11.5 mm + 21.4 mm + 中间 3.0 mm 垫圈轴向零误差对齐核验](../03_配图与爆炸演示视频/06_前后髋齿轮11p5mm对齐核验图.jpg)
 
 | 零件预览 | STEP 文件 | 零件说明 | 整机数量 |
 | :---: | :--- | :--- | :---: |
-| <img src="STEP_加工零件包/previews/Leg_RearMotor_DriveGear_T11.jpg" width="130"> | [`RearMotor_DriveGear_27T_T11.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/RearMotor_DriveGear_27T_T11.STEP) | **【实机首选】前髋矮主动齿轮（内层 27 齿，光滑圆柱 11.0 mm 版，`HIP_1`）**：`OD 35` 光滑凸台 + 6×M3 沉头孔，配套 `3.0 mm` 机身侧垫圈（`MainGear_Chassis_Washer_OD36_T3.STEP`） | 2 |
-| <img src="STEP_加工零件包/previews/Leg_Gear_Input_A.jpg" width="130"> | [`Gear_Input_A_27T_T12p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Input_A_27T_T12p5.STEP) | **【CAD 备选 · 与上项二选一】前髋矮主动齿轮（内层 27 齿，原 CAD 12.5 mm 版）**：配套 `4.0 mm` 大垫片（`Center48_Rear_Spacer_OD36_ID11p82_T4.STEP`），加工时与上面 11.0 mm 版二选一即可 | 2（备选） |
-| <img src="STEP_加工零件包/previews/Leg_Gear_Input_B_Integral.jpg" width="130"> | [`Gear_Input_B_Integral_27T_L21p4.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Input_B_Integral_27T_L21p4.STEP) | **后髋高主动齿轮（外层 27 齿，`HIP_2` / `Input_B`）**：`OD 35 mm` 光滑圆柱凸台一体拉伸至电机输出面，总长 21.4 mm | 2 |
+| <img src="STEP_加工零件包/previews/Leg_RearMotor_DriveGear_T11p5.jpg" width="130"> | [`RearMotor_DriveGear_27T_T11p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/RearMotor_DriveGear_27T_T11p5.STEP) | **【实机首选 · 零误差对齐】前髋矮主动齿轮（内层 27 齿，光滑圆柱 11.5 mm 版，`HIP_1`）**：`OD 35 × 5.5 mm` 光滑凸台 + `6.0 mm` 齿宽 + 6×M3 沉头孔，**电机端 0 mm 免垫片直装**，配套中间 `3.0 mm` 机身侧垫圈（`MainGear_Chassis_Washer_OD36_T3.STEP`）与内层从动齿轮 A `5.5~11.5 mm` 完全对齐 | 2 |
+| <img src="STEP_加工零件包/previews/Leg_Gear_Input_A.jpg" width="130"> | [`Gear_Input_A_27T_T12p5.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Input_A_27T_T12p5.STEP) | **【CAD 备选 · 与上项二选一】前髋矮主动齿轮（内层 27 齿，原 CAD 12.5 mm 版）**：配套中间 `4.0 mm` 大垫片（`Center48_Rear_Spacer_OD36_ID11p82_T4.STEP`），加工时与上面 11.5 mm 版二选一即可 | 2（备选） |
+| <img src="STEP_加工零件包/previews/Leg_Gear_Input_B_Integral.jpg" width="130"> | [`Gear_Input_B_Integral_27T_L21p4.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Input_B_Integral_27T_L21p4.STEP) | **后髋高主动齿轮（外层 27 齿，`HIP_2` / `Input_B`）**：`OD 35 × 14.9 mm` 光滑圆柱凸台一体拉伸至电机输出面 + `6.5 mm` 齿宽，总长 `21.4 mm`，**电机端 0 mm 免垫片直装**，100% 全齿宽啮合外层从动齿轮 B | 2 |
 | <img src="STEP_加工零件包/previews/Leg_Gear_Output_A.jpg" width="130"> | [`Gear_Output_A_Inner_27T_T8.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Output_A_Inner_27T_T8.STEP) | **内侧从动输出齿轮 A**（27 齿，厚 8.0 mm） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_Gear_Output_B.jpg" width="130"> | [`Gear_Output_B_Outer_27T_T12p6.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/Gear_Output_B_Outer_27T_T12p6.STEP) | **外侧从动输出齿轮 B**（27 齿，厚 12.6 mm） | 2 |
 | <img src="STEP_加工零件包/previews/Leg_MainGear_PressurePlate.jpg" width="130"> | [`MainGear_PressurePlate_OD42_T7p9.STEP`](STEP_加工零件包/02_轮腿连杆与齿轮_Legs/MainGear_PressurePlate_OD42_T7p9.STEP) | **主齿轮压盘**（OD 42 × 厚 7.9 mm，带 6 孔端面定位） | 2 |
