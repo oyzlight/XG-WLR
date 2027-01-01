@@ -229,6 +229,7 @@ flowchart LR
 <summary><b>5. 前面板想加装一块屏幕，尺寸怎么选？</b></summary>
 
 前面板（`Front_Panel_ABS_Black.STEP`，外形 `184.0 × 79.8 mm`）正面预留了 **`143.7 × 76.0 mm`**（深 `1.0 mm`、四角 `R4`）的嵌装槽，可根据需要选配外形不超过 `143 × 75 mm` 的 **4.3 寸 ~ 5.0 寸横屏模块**（不占用主控 STM32 引脚；不装屏幕也可直接使用）。
+![Uploading image.png…]()
 
 </details>
 
